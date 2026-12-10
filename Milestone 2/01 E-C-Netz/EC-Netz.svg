@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" 
+     width="440" 
+     height="2790" 
+     viewBox="30 10 440 2790">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  
+  <style>
+    .place { fill: white; stroke: #1a1a1a; stroke-width: 2; }
+    .transition { fill: white; stroke: #1a1a1a; stroke-width: 2; }
+    .operator-and { fill: white; stroke: #4CAF50; stroke-width: 2; }
+    .operator-xor { fill: white; stroke: #FF9800; stroke-width: 2; }
+    .arc { fill: none; stroke: #1a1a1a; stroke-width: 2; marker-end: url(#arrowhead); }
+    .token { fill: #1a1a1a; }
+    .label { font-family: system-ui, sans-serif; font-size: 12px; fill: #333; text-anchor: middle; }
+  </style>
+  
+  <!-- Arcs -->
+  <line class="arc" x1="119.34101734291397" y1="99.98914059827635" x2="117.49450549450549" y2="156"/>
+  <line class="arc" x1="116.23076923076923" y1="186" x2="114.02429503946315" y2="229.02624673046822"/>
+  <line class="arc" x1="112.2597667898024" y1="268.9862966753353" x2="110.55555555555556" y2="315"/>
+  <line class="arc" x1="109.64285714285714" y1="345" x2="108.47605555892576" y2="394.00566652511725"/>
+  <line class="arc" x1="108" y1="434" x2="108" y2="486"/>
+  <line class="arc" x1="108.3409090909091" y1="516" x2="109.54557189293412" y2="569.0051632891011"/>
+  <line class="arc" x1="111.09724607657736" y1="608.969878593708" x2="114.17582417582418" y2="665"/>
+  <line class="arc" x1="116.45161290322581" y1="695" x2="122.07351610279619" y2="753.092999728894"/>
+  <line class="arc" x1="127.61749388124302" y1="792.670122979259" x2="137.24137931034483" y2="845"/>
+  <line class="arc" x1="137" y1="875" x2="123.92232270276367" y2="940.3883864861816"/>
+  <line class="arc" x1="126.80882167209701" y1="978.805316999125" x2="156.5689655172414" y2="1061"/>
+  <line class="arc" x1="139.99759673154625" y1="960.3100402594038" x2="229" y2="961.6899224806201"/>
+  <line class="arc" x1="269" y1="968.9333333333333" x2="305.1032760300275" y2="981.4491356904095"/>
+  <line class="arc" x1="333.2603611006475" y1="1005.7269769640967" x2="351.1641791044776" y2="1040"/>
+  <line class="arc" x1="353.1666666666667" y1="1070" x2="338.248925223099" y2="1108.3599065691742"/>
+  <line class="arc" x1="313.9840400528142" y1="1137.5098576144383" x2="283" y2="1156.6470588235295"/>
+  <line class="arc" x1="166.11764705882354" y1="1305" x2="162.1744404390294" y2="1372.0345125365002"/>
+  <line class="arc" x1="160.60791850131108" y1="1411.9961564331345" x2="159.29411764705884" y2="1479"/>
+  <line class="arc" x1="159.2970297029703" y1="1509" x2="160.60403802042373" y2="1575.003920031398"/>
+  <line class="arc" x1="162.36932822633852" y1="1614.9530684409328" x2="166.97058823529412" y2="1682"/>
+  <line class="arc" x1="169.83962264150944" y1="1712" x2="178.56541073251378" y2="1783.1487336651123"/>
+  <line class="arc" x1="176.768141136377" y1="1822.5471576081634" x2="163.24742268041237" y2="1885"/>
+  <line class="arc" x1="199.1119311486737" y1="1811.4828031962143" x2="240" y2="1830.632911392405"/>
+  <line class="arc" x1="280" y1="1852" x2="342.85014148574913" y2="1889.7100848914495"/>
+  <line class="arc" x1="345.85786437626905" y1="1914.142135623731" x2="295" y2="1965"/>
+  <line class="arc" x1="190.4394726070187" y1="2027.992143683" x2="188.42056074766356" y2="2100"/>
+  <line class="arc" x1="188.4368932038835" y1="2130" x2="190.41772265930396" y2="2198.008477969436"/>
+  <line class="arc" x1="191.76135250686298" y1="2237.985503305153" x2="194.42857142857144" y2="2308"/>
+  <line class="arc" x1="208.91304347826087" y1="2338" x2="245.3991313230292" y2="2377.3365634576408"/>
+  <line class="arc" x1="181.5441176470588" y1="2338" x2="147.35508511325423" y2="2376.1123641360446"/>
+  <line class="arc" x1="268.0322832250334" y1="2409.8442668592124" x2="292.4074074074074" y2="2458"/>
+  <line class="arc" x1="302.0689655172414" y1="2488" x2="309.2672520572594" y2="2540.1875774151304"/>
+  <line class="arc" x1="126.09355774574217" y1="2409.370851120187" x2="106.45569620253164" y2="2455"/>
+  <line class="arc" x1="100" y1="2485" x2="100" y2="2534"/>
+  <line class="arc" x1="109.14137733004769" y1="2571.7886261557683" x2="129.29166666666666" y2="2611"/>
+  <line class="arc" x1="157" y1="2635.041095890411" x2="191.77561005393594" y2="2650.76157714767"/>
+  <line class="arc" x1="229.6656400996892" y1="2655.358214796354" x2="271" y2="2647.703703703704"/>
+  <line class="arc" x1="307.1492874992733" y1="2579.4028500029067" x2="294.75" y2="2629"/>
+  <line class="arc" x1="311" y1="2654.2752293577983" x2="382.2104524248082" y2="2690.860415924672"/>
+  <line class="arc" x1="164.83018867924528" y1="1091" x2="178.2918428160435" y2="1162.3467669250306"/>
+  <line class="arc" x1="243" y1="1172.20987654321" x2="201.74728901588693" y2="1178.830682009796"/>
+  <line class="arc" x1="179.24863257450625" y1="1201.8098454635551" x2="169.08333333333334" y2="1275"/>
+  <line class="arc" x1="164.30555555555554" y1="1915" x2="185.4820724223242" y2="1988.7762523100328"/>
+  <line class="arc" x1="260" y1="1986.2921348314608" x2="210.07812168868554" y2="2001.9978943001888"/>
+  
+  <!-- Places -->
+  
+  <g>
+    <circle class="place" cx="120" cy="80" r="20"/>
+    <circle class="token" cx="120" cy="80" r="4"/>
+    <text x="120" y="118" class="label">Kundenanfrage</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="113" cy="249" r="20"/>
+    
+    <text x="113" y="287" class="label">Wunsch erfasst</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="108" cy="414" r="20"/>
+    
+    <text x="108" y="452" class="label">Skizzen vorhanden</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="110" cy="589" r="20"/>
+    
+    <text x="110" y="627" class="label">Bestellung erfasst</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="124" cy="773" r="20"/>
+    
+    <text x="124" y="811" class="label">Lager informiert</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="120" cy="960" r="20"/>
+    
+    <text x="120" y="998" class="label">Teile geprüft</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="324" cy="988" r="20"/>
+    
+    <text x="324" y="1026" class="label">Teile fehlen</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="331" cy="1127" r="20"/>
+    
+    <text x="331" y="1165" class="label">Teile bestellt</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="182" cy="1182" r="20"/>
+    
+    <text x="182" y="1220" class="label">Teile im Lager</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="161" cy="1392" r="20"/>
+    
+    <text x="161" y="1430" class="label">Teile bereitgestellt</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="161" cy="1595" r="20"/>
+    
+    <text x="161" y="1633" class="label">Produkt hergestellt</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="181" cy="1803" r="20"/>
+    
+    <text x="181" y="1841" class="label">Produkt geprüft</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="360" cy="1900" r="20"/>
+    
+    <text x="360" y="1938" class="label">Mängel vorhanden</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="191" cy="2008" r="20"/>
+    
+    <text x="191" y="2046" class="label">Qualitätskontrolle abgeschlossen</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="191" cy="2218" r="20"/>
+    
+    <text x="191" y="2256" class="label">Produkt verpackt</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="259" cy="2392" r="20"/>
+    
+    <text x="259" y="2430" class="label">Kundeninformation</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="134" cy="2391" r="20"/>
+    
+    <text x="134" y="2429" class="label">Rechnungserstellung</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="312" cy="2560" r="20"/>
+    
+    <text x="312" y="2598" class="label">Kunde informiert</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="100" cy="2554" r="20"/>
+    
+    <text x="100" y="2592" class="label">Rechnung erstellt</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="210" cy="2659" r="20"/>
+    
+    <text x="210" y="2697" class="label">Rechnung versendet</text>
+  </g>
+
+  <g>
+    <circle class="place" cx="400" cy="2700" r="20"/>
+    
+    <text x="400" y="2738" class="label">Auftrag abgeschlossen</text>
+  </g>
+  
+  <!-- Transitions -->
+  
+  <g>
+    <rect class="transition" x="97" y="156" width="40" height="30"/>
+    <text x="117" y="204" class="label">Kundenwunsch aufnehmen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="90" y="315" width="40" height="30"/>
+    <text x="110" y="363" class="label">Skizzen entgegennehmen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="88" y="486" width="40" height="30"/>
+    <text x="108" y="534" class="label">Bestellung ins System eintragen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="95" y="665" width="40" height="30"/>
+    <text x="115" y="713" class="label">Lager informieren</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="120" y="845" width="40" height="30"/>
+    <text x="140" y="893" class="label">Vorhandene Teile prüfen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="142" y="1061" width="40" height="30"/>
+    <text x="162" y="1109" class="label">Alle benötigten Teile vorhanden</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="229" y="947" width="40" height="30"/>
+    <text x="249" y="995" class="label">Fehlende Teile festgestellt</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="339" y="1040" width="40" height="30"/>
+    <text x="359" y="1088" class="label">Fehlende Teile nachbestellen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="243" y="1154" width="40" height="30"/>
+    <text x="263" y="1202" class="label">Teile eingetroffen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="147" y="1275" width="40" height="30"/>
+    <text x="167" y="1323" class="label">Teile bereitstellen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="139" y="1479" width="40" height="30"/>
+    <text x="159" y="1527" class="label">Produkt herstellen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="148" y="1682" width="40" height="30"/>
+    <text x="168" y="1730" class="label">Produkt überprüfen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="140" y="1885" width="40" height="30"/>
+    <text x="160" y="1933" class="label">Keine Mängel festgestellt</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="240" y="1825" width="40" height="30"/>
+    <text x="260" y="1873" class="label">Mängel festgestellt</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="260" y="1965" width="40" height="30"/>
+    <text x="280" y="2013" class="label">Mängel ausbessern</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="168" y="2100" width="40" height="30"/>
+    <text x="188" y="2148" class="label">Produkt verpacken</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="175" y="2308" width="40" height="30"/>
+    <text x="195" y="2356" class="label">Produkt versenden</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="280" y="2458" width="40" height="30"/>
+    <text x="300" y="2506" class="label">Kunden über Versand informieren</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="80" y="2455" width="40" height="30"/>
+    <text x="100" y="2503" class="label">Rechnung erstellen</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="117" y="2611" width="40" height="30"/>
+    <text x="137" y="2659" class="label">Rechnung versenden</text>
+  </g>
+
+  <g>
+    <rect class="transition" x="271" y="2629" width="40" height="30"/>
+    <text x="291" y="2677" class="label">Auftrag abschließen</text>
+  </g>
+  
+  <!-- Operators -->
+  
+</svg>
