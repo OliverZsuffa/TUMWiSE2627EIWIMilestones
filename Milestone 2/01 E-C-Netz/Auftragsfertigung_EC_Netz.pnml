@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
     <pnml>
         <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
-    
-            <place id="P1">
+<place id="P1">
                 <name>
                     <text>P1</text>
                 </name>
@@ -13,8 +12,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P2">
+<place id="P2">
                 <name>
                     <text>P2</text>
                 </name>
@@ -25,8 +23,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P3">
+<place id="P3">
                 <name>
                     <text>P3</text>
                 </name>
@@ -36,7 +33,8 @@
                 <capacity>
                     <text>1</text>
                 </capacity>
-            </place><place id="P4">
+            </place>
+<place id="P4">
                 <name>
                     <text>P4</text>
                 </name>
@@ -47,8 +45,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P5">
+<place id="P5">
                 <name>
                     <text>P5</text>
                 </name>
@@ -59,8 +56,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P6">
+<place id="P6">
                 <name>
                     <text>P6</text>
                 </name>
@@ -71,8 +67,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P7">
+<place id="P7">
                 <name>
                     <text>P7</text>
                 </name>
@@ -83,8 +78,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P8">
+<place id="P8">
                 <name>
                     <text>P8</text>
                 </name>
@@ -95,8 +89,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P9">
+<place id="P9">
                 <name>
                     <text>P9</text>
                 </name>
@@ -107,8 +100,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P10">
+<place id="P10">
                 <name>
                     <text>P10</text>
                 </name>
@@ -119,8 +111,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P11">
+<place id="P11">
                 <name>
                     <text>P11</text>
                 </name>
@@ -131,8 +122,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P12">
+<place id="P12">
                 <name>
                     <text>P12</text>
                 </name>
@@ -143,8 +133,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P13">
+<place id="P13">
                 <name>
                     <text>P13</text>
                 </name>
@@ -155,8 +144,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P14">
+<place id="P14">
                 <name>
                     <text>P14</text>
                 </name>
@@ -167,8 +155,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P15">
+<place id="P15">
                 <name>
                     <text>P15</text>
                 </name>
@@ -179,8 +166,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P16">
+<place id="P16">
                 <name>
                     <text>P16</text>
                 </name>
@@ -191,8 +177,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P17">
+<place id="P17">
                 <name>
                     <text>P17</text>
                 </name>
@@ -203,8 +188,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P18">
+<place id="P18">
                 <name>
                     <text>P18</text>
                 </name>
@@ -215,8 +199,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P19">
+<place id="P19">
                 <name>
                     <text>P19</text>
                 </name>
@@ -227,8 +210,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P20">
+<place id="P20">
                 <name>
                     <text>P20</text>
                 </name>
@@ -239,8 +221,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P21">
+<place id="P21">
                 <name>
                     <text>P21</text>
                 </name>
@@ -251,8 +232,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P22">
+<place id="P22">
                 <name>
                     <text>P22</text>
                 </name>
@@ -263,8 +243,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P23">
+<place id="P23">
                 <name>
                     <text>P23</text>
                 </name>
@@ -275,8 +254,7 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <place id="P24">
+<place id="P24">
                 <name>
                     <text>P24</text>
                 </name>
@@ -287,440 +265,423 @@
                     <text>1</text>
                 </capacity>
             </place>
-        
-            <transition id="T1">
+<transition id="T1">
                 <name>
                     <text>Kundenwunsch aufnehmen</text>
                 </name>
             </transition>
-        
-            <transition id="T2">
+<transition id="T2">
                 <name>
                     <text>Skizzen entgegennehmen</text>
                 </name>
-            </transition><transition id="T3">
+            </transition>
+<transition id="T3">
                 <name>
                     <text>Bestellung ins System eintragen</text>
                 </name>
             </transition>
-        
-            <transition id="T4">
+<transition id="T4">
                 <name>
                     <text>Lager informieren</text>
                 </name>
             </transition>
-        
-            <transition id="T5">
+<transition id="T5">
                 <name>
                     <text>Vorhandene Teile prüfen</text>
                 </name>
             </transition>
-        
-            <transition id="T6">
+<transition id="T6">
                 <name>
                     <text>Alle benötigten Teile vorhanden</text>
                 </name>
             </transition>
-        
-            <transition id="T7">
+<transition id="T7">
                 <name>
                     <text>Fehlende Teile festgestellt</text>
                 </name>
             </transition>
-        
-            <transition id="T8">
+<transition id="T8">
                 <name>
                     <text>Fehlende Teile nachbestellen</text>
                 </name>
             </transition>
-        
-            <transition id="T9">
+<transition id="T9">
                 <name>
                     <text>Teile eingetroffen</text>
                 </name>
             </transition>
-        
-            <transition id="T10">
+<transition id="T10">
                 <name>
                     <text>Teile bereitstellen</text>
                 </name>
             </transition>
-        
-            <transition id="T11">
+<transition id="T11">
                 <name>
                     <text>Nachbestellte Teile bereitstellen</text>
                 </name>
             </transition>
-        
-            <transition id="T12">
+<transition id="T12">
                 <name>
                     <text>Produkt herstellen</text>
                 </name>
             </transition>
-        
-            <transition id="T13">
+<transition id="T13">
                 <name>
                     <text>Produkt überprüfen</text>
                 </name>
             </transition>
-        
-            <transition id="T14">
+<transition id="T14">
                 <name>
                     <text>Keine Mängel festgestellt</text>
                 </name>
             </transition>
-        
-            <transition id="T15">
+<transition id="T15">
                 <name>
                     <text>Mängel festgestellt</text>
                 </name>
             </transition>
-        
-            <transition id="T16">
+<transition id="T16">
                 <name>
                     <text>Mängel ausbessern</text>
                 </name>
             </transition>
-        
-            <transition id="T17">
+<transition id="T17">
                 <name>
                     <text>Qualitätskontrolle abgeschlossen</text>
                 </name>
             </transition>
-        
-            <transition id="T18">
+<transition id="T18">
                 <name>
                     <text>Mängel behoben</text>
                 </name>
             </transition>
-        
-            <transition id="T19">
+<transition id="T19">
                 <name>
                     <text>Produkt verpacken</text>
                 </name>
             </transition>
-        
-            <transition id="T20">
-                <name>
-                    <text>Kunden über Versand informieren</text>
-                </name>
-            </transition>
-        
-            <transition id="T21">
-                <name>
-                    <text>Rechnung erstellen</text>
-                </name>
-            </transition>
-        
-            <transition id="T22">
-                <name>
-                    <text>Rechnung versenden</text>
-                </name>
-            </transition>
-        
-            <transition id="T23">
-                <name>
-                    <text>Auftrag abschließen</text>
-                </name>
-            </transition>
-        
-            <transition id="T24">
+<transition id="T20">
                 <name>
                     <text>Produkt versenden</text>
                 </name>
             </transition>
-        
-                <arc id="a_T1_P2" source="T1" target="P2">
+<transition id="T21">
+                <name>
+                    <text>Kunden über Versand informieren</text>
+                </name>
+            </transition>
+<transition id="T22">
+                <name>
+                    <text>Rechnung erstellen</text>
+                </name>
+            </transition>
+<transition id="T23">
+                <name>
+                    <text>Rechnung versenden</text>
+                </name>
+            </transition>
+<transition id="T24">
+                <name>
+                    <text>Auftrag abschließen</text>
+                </name>
+            </transition>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+        <arc id="a_P1_T1" source="P1" target="T1">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P1_T1" source="P1" target="T1">
+<arc id="a_T1_P2" source="T1" target="P2">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T2_P3" source="T2" target="P3">
+<arc id="a_P2_T2" source="P2" target="T2">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P2_T2" source="P2" target="T2">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc><arc id="a_T3_P4" source="T3" target="P4">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc><arc id="a_T4_P5" source="T4" target="P5">
+<arc id="a_T2_P3" source="T2" target="P3">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P4_T4" source="P4" target="T4">
+<arc id="a_P3_T3" source="P3" target="T3"><inscription><text>1</text></inscription></arc>
+<arc id="a_T3_P4" source="T3" target="P4">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T5_P6" source="T5" target="P6">
+<arc id="a_P4_T4" source="P4" target="T4">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P5_T5" source="P5" target="T5">
+<arc id="a_T4_P5" source="T4" target="P5">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T6_P7" source="T6" target="P7">
+<arc id="a_P5_T5" source="P5" target="T5">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P6_T6" source="P6" target="T6">
+<arc id="a_T5_P6" source="T5" target="P6">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T7_P8" source="T7" target="P8">
+<arc id="a_P6_T6" source="P6" target="T6">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P6_T7" source="P6" target="T7">
+<arc id="a_T6_P7" source="T6" target="P7">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T8_P9" source="T8" target="P9">
+<arc id="a_P6_T7" source="P6" target="T7">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P8_T8" source="P8" target="T8">
+<arc id="a_T7_P8" source="T7" target="P8">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T9_P10" source="T9" target="P10">
+<arc id="a_P8_T8" source="P8" target="T8">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P9_T9" source="P9" target="T9">
+<arc id="a_T8_P9" source="T8" target="P9">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T10_P11" source="T10" target="P11">
+<arc id="a_P9_T9" source="P9" target="T9">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P7_T10" source="P7" target="T10">
+<arc id="a_T9_P10" source="T9" target="P10">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T11_P11" source="T11" target="P11">
+<arc id="a_P7_T10" source="P7" target="T10">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P10_T11" source="P10" target="T11">
+<arc id="a_T10_P11" source="T10" target="P11">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T12_P12" source="T12" target="P12">
+<arc id="a_P10_T11" source="P10" target="T11">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P11_T12" source="P11" target="T12">
+<arc id="a_T11_P11" source="T11" target="P11">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T13_P13" source="T13" target="P13">
+<arc id="a_P11_T12" source="P11" target="T12">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P12_T13" source="P12" target="T13">
+<arc id="a_T12_P12" source="T12" target="P12">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T14_P14" source="T14" target="P14">
+<arc id="a_P12_T13" source="P12" target="T13">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P13_T14" source="P13" target="T14">
+<arc id="a_T13_P13" source="T13" target="P13">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T15_P15" source="T15" target="P15">
+<arc id="a_P13_T14" source="P13" target="T14">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P13_T15" source="P13" target="T15">
+<arc id="a_T14_P14" source="T14" target="P14">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T16_P16" source="T16" target="P16">
+<arc id="a_P13_T15" source="P13" target="T15">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P15_T16" source="P15" target="T16">
+<arc id="a_T15_P15" source="T15" target="P15">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T17_P17" source="T17" target="P17">
+<arc id="a_P15_T16" source="P15" target="T16">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P14_T17" source="P14" target="T17">
+<arc id="a_T16_P16" source="T16" target="P16">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T18_P17" source="T18" target="P17">
+<arc id="a_P14_T17" source="P14" target="T17">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P16_T18" source="P16" target="T18">
+<arc id="a_T17_P17" source="T17" target="P17">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T19_P24" source="T19" target="P24">
+<arc id="a_P16_T18" source="P16" target="T18">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P17_T19" source="P17" target="T19">
+<arc id="a_T18_P17" source="T18" target="P17">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T20_P20" source="T20" target="P20">
+<arc id="a_P17_T19" source="P17" target="T19">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P18_T20" source="P18" target="T20">
+<arc id="a_T19_P18" source="T19" target="P18">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T21_P21" source="T21" target="P21">
+<arc id="a_P18_T20" source="P18" target="T20">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P19_T21" source="P19" target="T21">
+<arc id="a_T20_P19" source="T20" target="P19">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T22_P22" source="T22" target="P22">
+<arc id="a_T20_P20" source="T20" target="P20">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P21_T22" source="P21" target="T22">
+<arc id="a_P19_T21" source="P19" target="T21">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T23_P23" source="T23" target="P23">
+<arc id="a_T21_P21" source="T21" target="P21">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P20_T23" source="P20" target="T23">
+<arc id="a_P20_T22" source="P20" target="T22">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P22_T23" source="P22" target="T23">
+<arc id="a_T22_P22" source="T22" target="P22">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T24_P18" source="T24" target="P18">
+<arc id="a_P22_T23" source="P22" target="T23">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_T24_P19" source="T24" target="P19">
+<arc id="a_T23_P23" source="T23" target="P23">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-            
-                <arc id="a_P24_T24" source="P24" target="T24">
+<arc id="a_P23_T24" source="P23" target="T24">
                     <inscription>
                         <text>1</text>
                     </inscription>
                 </arc>
-                <arc id="a_P3_T3" source="P3" target="T3"><inscription><text>1</text></inscription></arc>
-            
-        </net>
+<arc id="a_P21_T24" source="P21" target="T24">
+                    <inscription>
+                        <text>1</text>
+                    </inscription>
+                </arc>
+<arc id="a_T24_P24" source="T24" target="P24">
+                    <inscription>
+                        <text>1</text>
+                    </inscription>
+                </arc>
+</net>
     </pnml>
     
