@@ -136,7 +136,7 @@
         <position x="181" y="1803"/>
       </graphics>
     </place>
-    <place id="P14">
+    <place id="P13">
       <name>
         <text>Mängel vorhanden</text>
       </name>
@@ -147,7 +147,7 @@
         <position x="360" y="1900"/>
       </graphics>
     </place>
-    <place id="P16">
+    <place id="P14">
       <name>
         <text>Qualitätskontrolle abgeschlossen</text>
       </name>
@@ -158,7 +158,7 @@
         <position x="191" y="2008"/>
       </graphics>
     </place>
-    <place id="P17">
+    <place id="P15">
       <name>
         <text>Produkt verpackt</text>
       </name>
@@ -169,7 +169,7 @@
         <position x="191" y="2218"/>
       </graphics>
     </place>
-    <place id="P18">
+    <place id="P16">
       <name>
         <text>Kundeninformation</text>
       </name>
@@ -180,7 +180,7 @@
         <position x="259" y="2392"/>
       </graphics>
     </place>
-    <place id="P19">
+    <place id="P17">
       <name>
         <text>Rechnungserstellung</text>
       </name>
@@ -191,7 +191,7 @@
         <position x="134" y="2391"/>
       </graphics>
     </place>
-    <place id="P20">
+    <place id="P18">
       <name>
         <text>Kunde informiert</text>
       </name>
@@ -202,7 +202,7 @@
         <position x="312" y="2560"/>
       </graphics>
     </place>
-    <place id="P21">
+    <place id="P19">
       <name>
         <text>Rechnung erstellt</text>
       </name>
@@ -213,7 +213,7 @@
         <position x="100" y="2554"/>
       </graphics>
     </place>
-    <place id="P22">
+    <place id="P20">
       <name>
         <text>Rechnung versendet</text>
       </name>
@@ -224,7 +224,7 @@
         <position x="210" y="2659"/>
       </graphics>
     </place>
-    <place id="P23">
+    <place id="P21">
       <name>
         <text>Auftrag abgeschlossen</text>
       </name>
@@ -355,7 +355,7 @@
         <position x="280" y="1980"/>
       </graphics>
     </transition>
-    <transition id="T18">
+    <transition id="T16">
       <name>
         <text>Produkt verpacken</text>
       </name>
@@ -363,7 +363,7 @@
         <position x="188" y="2115"/>
       </graphics>
     </transition>
-    <transition id="T19">
+    <transition id="T17">
       <name>
         <text>Produkt versenden</text>
       </name>
@@ -371,7 +371,7 @@
         <position x="195" y="2323"/>
       </graphics>
     </transition>
-    <transition id="T20">
+    <transition id="T18">
       <name>
         <text>Kunden über Versand informieren</text>
       </name>
@@ -379,7 +379,7 @@
         <position x="300" y="2473"/>
       </graphics>
     </transition>
-    <transition id="T21">
+    <transition id="T19">
       <name>
         <text>Rechnung erstellen</text>
       </name>
@@ -387,7 +387,7 @@
         <position x="100" y="2470"/>
       </graphics>
     </transition>
-    <transition id="T22">
+    <transition id="T20">
       <name>
         <text>Rechnung versenden</text>
       </name>
@@ -395,7 +395,7 @@
         <position x="137" y="2626"/>
       </graphics>
     </transition>
-    <transition id="T23">
+    <transition id="T21">
       <name>
         <text>Auftrag abschließen</text>
       </name>
@@ -403,49 +403,49 @@
         <position x="291" y="2644"/>
       </graphics>
     </transition>
-    <arc id="a_P1_T1" source="P1" target="T1"/>
-    <arc id="a_T1_P2" source="T1" target="P2"/>
-    <arc id="a_P2_T2" source="P2" target="T2"/>
-    <arc id="a_T2_P3" source="T2" target="P3"/>
-    <arc id="a_P3_T3" source="P3" target="T3"/>
-    <arc id="a_T3_P4" source="T3" target="P4"/>
-    <arc id="a_P4_T4" source="P4" target="T4"/>
-    <arc id="a_T4_P5" source="T4" target="P5"/>
-    <arc id="a_P5_T5" source="P5" target="T5"/>
-    <arc id="a_T5_P6" source="T5" target="P6"/>
-    <arc id="a_P6_T6" source="P6" target="T6"/>
-    <arc id="a_P6_T7" source="P6" target="T7"/>
-    <arc id="a_T7_P7" source="T7" target="P7"/>
-    <arc id="a_P7_T8" source="P7" target="T8"/>
-    <arc id="a_T8_P8" source="T8" target="P8"/>
-    <arc id="a_P8_T9" source="P8" target="T9"/>
-    <arc id="a_T10_P10" source="T10" target="P10"/>
-    <arc id="a_P10_T11" source="P10" target="T11"/>
-    <arc id="a_T11_P11" source="T11" target="P11"/>
-    <arc id="a_P11_T12" source="P11" target="T12"/>
-    <arc id="a_T12_P12" source="T12" target="P12"/>
-    <arc id="a_P12_T13" source="P12" target="T13"/>
-    <arc id="a_P12_T14" source="P12" target="T14"/>
-    <arc id="a_T14_P14" source="T14" target="P14"/>
-    <arc id="a_P14_T15" source="P14" target="T15"/>
-    <arc id="a_P16_T18" source="P16" target="T18"/>
-    <arc id="a_T18_P17" source="T18" target="P17"/>
-    <arc id="a_P17_T19" source="P17" target="T19"/>
-    <arc id="a_T19_P18" source="T19" target="P18"/>
-    <arc id="a_T19_P19" source="T19" target="P19"/>
-    <arc id="a_P18_T20" source="P18" target="T20"/>
-    <arc id="a_T20_P20" source="T20" target="P20"/>
-    <arc id="a_P19_T21" source="P19" target="T21"/>
-    <arc id="a_T21_P21" source="T21" target="P21"/>
-    <arc id="a_P21_T22" source="P21" target="T22"/>
-    <arc id="a_T22_P22" source="T22" target="P22"/>
-    <arc id="a_P22_T23" source="P22" target="T23"/>
-    <arc id="a_P20_T23" source="P20" target="T23"/>
-    <arc id="a_T23_P23" source="T23" target="P23"/>
-    <arc id="nX50hMyAwlyZMOrrd3Ho_" source="T6" target="P9"/>
-    <arc id="kIlqXQv3BA6VbPKmJBrrP" source="T9" target="P9"/>
-    <arc id="x8feaMI8uXQZG51fmOSVr" source="P9" target="T10"/>
-    <arc id="lwqRDEliqq-ailPPESSmo" source="T13" target="P16"/>
-    <arc id="v1zQjblKP1Nt2svU6LTyR" source="T15" target="P16"/>
+    <arc id="A1" source="P1" target="T1"/>
+    <arc id="A2" source="T1" target="P2"/>
+    <arc id="A3" source="P2" target="T2"/>
+    <arc id="A4" source="T2" target="P3"/>
+    <arc id="A5" source="P3" target="T3"/>
+    <arc id="A6" source="T3" target="P4"/>
+    <arc id="A7" source="P4" target="T4"/>
+    <arc id="A8" source="T4" target="P5"/>
+    <arc id="A9" source="P5" target="T5"/>
+    <arc id="A10" source="T5" target="P6"/>
+    <arc id="A11" source="P6" target="T6"/>
+    <arc id="A12" source="P6" target="T7"/>
+    <arc id="A13" source="T7" target="P7"/>
+    <arc id="A14" source="P7" target="T8"/>
+    <arc id="A15" source="T8" target="P8"/>
+    <arc id="A16" source="P8" target="T9"/>
+    <arc id="A17" source="T10" target="P10"/>
+    <arc id="A18" source="P10" target="T11"/>
+    <arc id="A19" source="T11" target="P11"/>
+    <arc id="A20" source="P11" target="T12"/>
+    <arc id="A21" source="T12" target="P12"/>
+    <arc id="A22" source="P12" target="T13"/>
+    <arc id="A23" source="P12" target="T14"/>
+    <arc id="A24" source="T14" target="P13"/>
+    <arc id="A25" source="P13" target="T15"/>
+    <arc id="A26" source="P14" target="T16"/>
+    <arc id="A27" source="T16" target="P15"/>
+    <arc id="A28" source="P15" target="T17"/>
+    <arc id="A29" source="T17" target="P16"/>
+    <arc id="A30" source="T17" target="P17"/>
+    <arc id="A31" source="P16" target="T18"/>
+    <arc id="A32" source="T18" target="P18"/>
+    <arc id="A33" source="P17" target="T19"/>
+    <arc id="A34" source="T19" target="P19"/>
+    <arc id="A35" source="P19" target="T20"/>
+    <arc id="A36" source="T20" target="P20"/>
+    <arc id="A37" source="P20" target="T21"/>
+    <arc id="A38" source="P18" target="T21"/>
+    <arc id="A39" source="T21" target="P21"/>
+    <arc id="A40" source="T6" target="P9"/>
+    <arc id="A41" source="T9" target="P9"/>
+    <arc id="A42" source="P9" target="T10"/>
+    <arc id="A43" source="T13" target="P14"/>
+    <arc id="A44" source="T15" target="P14"/>
   </net>
 </pnml>
