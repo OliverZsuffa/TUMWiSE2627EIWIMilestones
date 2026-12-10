@@ -303,7 +303,10 @@
         <mxCell id="message5" edge="1" parent="1" source="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 4;startArrow=oval;startFill=0;endArrow=blockThin;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="waitProduct" value="Versandmitteilung">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        </root>
+                <mxCell id="message4" value="Produktlieferung" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 4;startArrow=oval;startFill=0;endArrow=blockThin;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ship" target="deliveryReceived">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+</root>
     </mxGraphModel>
   </diagram>
 </mxfile>
