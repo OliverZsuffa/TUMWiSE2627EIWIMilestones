@@ -7,8 +7,8 @@
         <mxCell id="customerPool" parent="1" style="swimlane;html=1;startSize=34;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=14;" value="Kundenprozess" vertex="1">
           <mxGeometry height="155" width="850" x="40" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="customerLane" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Kunde" vertex="1">
-          <mxGeometry height="155" width="816" x="74" y="40" as="geometry" />
+        <mxCell id="customerLane" parent="customerPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Kunde" vertex="1">
+          <mxGeometry height="155" width="816" x="34" y="0" as="geometry" />
         </mxCell>
         <mxCell id="cRequest" parent="customerLane" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Anfrage stellen" vertex="1">
           <mxGeometry height="68" width="170" x="145" y="43.5" as="geometry" />
@@ -75,8 +75,8 @@
         <mxCell id="flow23" edge="1" parent="companyPool" source="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="parallelJoin" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lane1" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Bestellungseingang" vertex="1">
-          <mxGeometry height="190" width="1120" x="74" y="270" as="geometry" />
+        <mxCell id="lane1" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Bestellungseingang" vertex="1">
+          <mxGeometry height="190" width="1120" x="34" y="0" as="geometry" />
         </mxCell>
         <mxCell id="start" parent="lane1" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=standard;symbol=message;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Kundenanfrage eingegangen" vertex="1">
           <mxGeometry height="46" width="46" x="207" y="72" as="geometry" />
@@ -115,8 +115,8 @@
             <mxPoint x="780" y="95" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="lane2" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Lager" vertex="1">
-          <mxGeometry height="190" width="1840" x="74" y="460" as="geometry" />
+        <mxCell id="lane2" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Lager" vertex="1">
+          <mxGeometry height="190" width="1840" x="34" y="190" as="geometry" />
         </mxCell>
         <mxCell id="checkParts" parent="lane2" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Vorhandene Teile prüfen" vertex="1">
           <mxGeometry height="68" width="175" x="815" y="61" as="geometry" />
@@ -153,14 +153,14 @@
         <mxCell id="flow10" edge="1" parent="lane2" source="partsJoin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="makeAvailable" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lane3" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Einkauf" vertex="1">
-          <mxGeometry height="190" width="1270" x="74" y="650" as="geometry" />
+        <mxCell id="lane3" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Einkauf" vertex="1">
+          <mxGeometry height="190" width="1270" x="34" y="380" as="geometry" />
         </mxCell>
         <mxCell id="orderParts" parent="lane3" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Fehlende Teile nachbestellen" vertex="1">
           <mxGeometry height="68" width="190" x="968" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="lane4" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Produktion" vertex="1">
-          <mxGeometry height="190" width="2070" x="74" y="840" as="geometry" />
+        <mxCell id="lane4" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Produktion" vertex="1">
+          <mxGeometry height="190" width="2070" x="34" y="570" as="geometry" />
         </mxCell>
         <mxCell id="manufacture" parent="lane4" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Produkt herstellen" vertex="1">
           <mxGeometry height="68" width="170" x="1564" y="61" as="geometry" />
@@ -168,8 +168,8 @@
         <mxCell id="repair" parent="lane4" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Mängel ausbessern" vertex="1">
           <mxGeometry height="68" width="170" x="1785" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="lane5" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Qualitätskontrolle" vertex="1">
-          <mxGeometry height="190" width="2180" x="74" y="1030" as="geometry" />
+        <mxCell id="lane5" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Qualitätskontrolle" vertex="1">
+          <mxGeometry height="190" width="2180" x="34" y="760" as="geometry" />
         </mxCell>
         <mxCell id="quality" parent="lane5" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Qualitätskontrolle durchführen" vertex="1">
           <mxGeometry height="68" width="190" x="1554" y="61" as="geometry" />
@@ -186,8 +186,8 @@
         <mxCell id="flow14" edge="1" parent="lane5" source="qualityX" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="qualityJoin" value="Keine Mängel">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lane8" parent="1" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Rechnungswesen" vertex="1">
-          <mxGeometry height="190" width="2800" x="74" y="1600" as="geometry" />
+        <mxCell id="lane8" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Rechnungswesen" vertex="1">
+          <mxGeometry height="190" width="2800" x="34" y="1330" as="geometry" />
         </mxCell>
         <mxCell id="createInvoice" parent="lane8" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Rechnung erstellen" vertex="1">
           <mxGeometry height="68" width="175" x="2286" y="61" as="geometry" />
