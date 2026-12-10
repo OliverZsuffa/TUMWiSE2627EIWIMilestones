@@ -1,687 +1,985 @@
 <?xml version="1.0" encoding="UTF-8"?>
-    <pnml>
-        <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
-<place id="P1">
-                <name>
-                    <text>Kundenanfrage</text>
-                </name>
-                <initialMarking>
-                    <text>1</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P2">
-                <name>
-                    <text>Wunsch erfasst</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P3">
-                <name>
-                    <text>Skizzen vorhanden</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P4">
-                <name>
-                    <text>Bestellung erfasst</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P5">
-                <name>
-                    <text>Lager informiert</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P6">
-                <name>
-                    <text>Teile geprüft</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P7">
-                <name>
-                    <text>Alle Teile da</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P8">
-                <name>
-                    <text>Teile fehlen</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P9">
-                <name>
-                    <text>Teile bestellt</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P10">
-                <name>
-                    <text>Teile eingetroffen</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P11">
-                <name>
-                    <text>Teile bereitgestellt</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P12">
-                <name>
-                    <text>Produkt hergestellt</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P13">
-                <name>
-                    <text>Produkt geprüft</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P14">
-                <name>
-                    <text>Mängelfrei</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P15">
-                <name>
-                    <text>Mängel vorhanden</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P16">
-                <name>
-                    <text>Mängel behoben</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P17">
-                <name>
-                    <text>Produkt freigegeben</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P18">
-                <name>
-                    <text>Produkt verpackt</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P19">
-                <name>
-                    <text>Kunde informieren</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P20">
-                <name>
-                    <text>Rechnung erstellen</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P21">
-                <name>
-                    <text>Kunde informiert</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P22">
-                <name>
-                    <text>Rechnung erstellt</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P23">
-                <name>
-                    <text>Rechnung versendet</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<place id="P24">
-                <name>
-                    <text>Auftrag abgeschlossen</text>
-                </name>
-                <initialMarking>
-                    <text>0</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-<transition id="T1">
-                <name>
-                    <text>Kundenwunsch aufnehmen</text>
-                </name>
-            </transition>
-<transition id="T2">
-                <name>
-                    <text>Skizzen entgegennehmen</text>
-                </name>
-            </transition>
-<transition id="T3">
-                <name>
-                    <text>Bestellung ins System eintragen</text>
-                </name>
-            </transition>
-<transition id="T4">
-                <name>
-                    <text>Lager informieren</text>
-                </name>
-            </transition>
-<transition id="T5">
-                <name>
-                    <text>Vorhandene Teile prüfen</text>
-                </name>
-            </transition>
-<transition id="T6">
-                <name>
-                    <text>Alle benötigten Teile vorhanden</text>
-                </name>
-            </transition>
-<transition id="T7">
-                <name>
-                    <text>Fehlende Teile festgestellt</text>
-                </name>
-            </transition>
-<transition id="T8">
-                <name>
-                    <text>Fehlende Teile nachbestellen</text>
-                </name>
-            </transition>
-<transition id="T9">
-                <name>
-                    <text>Teile eingetroffen</text>
-                </name>
-            </transition>
-<transition id="T10">
-                <name>
-                    <text>Teile bereitstellen</text>
-                </name>
-            </transition>
-<transition id="T11">
-                <name>
-                    <text>Nachbestellte Teile bereitstellen</text>
-                </name>
-            </transition>
-<transition id="T12">
-                <name>
-                    <text>Produkt herstellen</text>
-                </name>
-            </transition>
-<transition id="T13">
-                <name>
-                    <text>Produkt überprüfen</text>
-                </name>
-            </transition>
-<transition id="T14">
-                <name>
-                    <text>Keine Mängel festgestellt</text>
-                </name>
-            </transition>
-<transition id="T15">
-                <name>
-                    <text>Mängel festgestellt</text>
-                </name>
-            </transition>
-<transition id="T16">
-                <name>
-                    <text>Mängel ausbessern</text>
-                </name>
-            </transition>
-<transition id="T17">
-                <name>
-                    <text>Qualitätskontrolle abgeschlossen</text>
-                </name>
-            </transition>
-<transition id="T18">
-                <name>
-                    <text>Mängel behoben</text>
-                </name>
-            </transition>
-<transition id="T19">
-                <name>
-                    <text>Produkt verpacken</text>
-                </name>
-            </transition>
-<transition id="T20">
-                <name>
-                    <text>Produkt versenden</text>
-                </name>
-            </transition>
-<transition id="T21">
-                <name>
-                    <text>Kunden über Versand informieren</text>
-                </name>
-            </transition>
-<transition id="T22">
-                <name>
-                    <text>Rechnung erstellen</text>
-                </name>
-            </transition>
-<transition id="T23">
-                <name>
-                    <text>Rechnung versenden</text>
-                </name>
-            </transition>
-<transition id="T24">
-                <name>
-                    <text>Auftrag abschließen</text>
-                </name>
-            </transition>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-            
-        <arc id="a_P1_T1" source="P1" target="T1">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T1_P2" source="T1" target="P2">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P2_T2" source="P2" target="T2">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T2_P3" source="T2" target="P3">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P3_T3" source="P3" target="T3"><inscription><text>1</text></inscription></arc>
-<arc id="a_T3_P4" source="T3" target="P4">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P4_T4" source="P4" target="T4">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T4_P5" source="T4" target="P5">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P5_T5" source="P5" target="T5">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T5_P6" source="T5" target="P6">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P6_T6" source="P6" target="T6">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T6_P7" source="T6" target="P7">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P6_T7" source="P6" target="T7">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T7_P8" source="T7" target="P8">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P8_T8" source="P8" target="T8">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T8_P9" source="T8" target="P9">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P9_T9" source="P9" target="T9">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T9_P10" source="T9" target="P10">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P7_T10" source="P7" target="T10">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T10_P11" source="T10" target="P11">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P10_T11" source="P10" target="T11">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T11_P11" source="T11" target="P11">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P11_T12" source="P11" target="T12">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T12_P12" source="T12" target="P12">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P12_T13" source="P12" target="T13">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T13_P13" source="T13" target="P13">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P13_T14" source="P13" target="T14">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T14_P14" source="T14" target="P14">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P13_T15" source="P13" target="T15">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T15_P15" source="T15" target="P15">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P15_T16" source="P15" target="T16">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T16_P16" source="T16" target="P16">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P14_T17" source="P14" target="T17">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T17_P17" source="T17" target="P17">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P16_T18" source="P16" target="T18">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T18_P17" source="T18" target="P17">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P17_T19" source="P17" target="T19">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T19_P18" source="T19" target="P18">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P18_T20" source="P18" target="T20">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T20_P19" source="T20" target="P19">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T20_P20" source="T20" target="P20">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P19_T21" source="P19" target="T21">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T21_P21" source="T21" target="P21">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P20_T22" source="P20" target="T22">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T22_P22" source="T22" target="P22">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P22_T23" source="P22" target="T23">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T23_P23" source="T23" target="P23">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P23_T24" source="P23" target="T24">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_P21_T24" source="P21" target="T24">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-<arc id="a_T24_P24" source="T24" target="P24">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-</net>
-    </pnml>
-    
+<pnml>
+  <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>net1</text>
+    </name>
+    <place id="P1">
+      <name>
+        <text>Kundenanfrage</text>
+      </name>
+      <initialMarking>
+        <text>1</text>
+      </initialMarking>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="70" y="130"/>
+      </graphics>
+    </place>
+    <place id="P2">
+      <name>
+        <text>Wunsch erfasst</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="390" y="130"/>
+      </graphics>
+    </place>
+    <place id="P3">
+      <name>
+        <text>Skizzen vorhanden</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="710" y="130"/>
+      </graphics>
+    </place>
+    <place id="P4">
+      <name>
+        <text>Bestellung erfasst</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1030" y="130"/>
+      </graphics>
+    </place>
+    <place id="P5">
+      <name>
+        <text>Lager informiert</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1350" y="130"/>
+      </graphics>
+    </place>
+    <place id="P6">
+      <name>
+        <text>Teile geprüft</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1670" y="130"/>
+      </graphics>
+    </place>
+    <place id="P8">
+      <name>
+        <text>Teile fehlen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1990" y="190"/>
+      </graphics>
+    </place>
+    <place id="P9">
+      <name>
+        <text>Teile bestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="2310" y="190"/>
+      </graphics>
+    </place>
+    <place id="P11">
+      <name>
+        <text>Teile bereitgestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="2950" y="130"/>
+      </graphics>
+    </place>
+    <place id="P12">
+      <name>
+        <text>Produkt hergestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3270" y="130"/>
+      </graphics>
+    </place>
+    <place id="P13">
+      <name>
+        <text>Produkt geprüft</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3590" y="130"/>
+      </graphics>
+    </place>
+    <place id="P14">
+      <name>
+        <text>Mängelfrei</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4230" y="70"/>
+      </graphics>
+    </place>
+    <place id="P15">
+      <name>
+        <text>Mängel vorhanden</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3910" y="190"/>
+      </graphics>
+    </place>
+    <place id="P16">
+      <name>
+        <text>Mängel behoben</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4230" y="190"/>
+      </graphics>
+    </place>
+    <place id="P17">
+      <name>
+        <text>Produkt freigegeben</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4550" y="130"/>
+      </graphics>
+    </place>
+    <place id="P18">
+      <name>
+        <text>Produkt verpackt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4870" y="130"/>
+      </graphics>
+    </place>
+    <place id="P19">
+      <name>
+        <text>Kunde informieren</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5510" y="190"/>
+      </graphics>
+    </place>
+    <place id="P20">
+      <name>
+        <text>Rechnung erstellen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5190" y="70"/>
+      </graphics>
+    </place>
+    <place id="P21">
+      <name>
+        <text>Kunde informiert</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5830" y="190"/>
+      </graphics>
+    </place>
+    <place id="P22">
+      <name>
+        <text>Rechnung erstellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5510" y="70"/>
+      </graphics>
+    </place>
+    <place id="P23">
+      <name>
+        <text>Rechnung versendet</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5830" y="70"/>
+      </graphics>
+    </place>
+    <place id="P24">
+      <name>
+        <text>Auftrag abgeschlossen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="6150" y="130"/>
+      </graphics>
+    </place>
+    <place id="s1ZP48-6IirovEgoRP08X">
+      <name>
+        <text>Teile im Lager</text>
+      </name>
+      <graphics>
+        <position x="2600" y="120"/>
+      </graphics>
+    </place>
+    <transition id="T1">
+      <name>
+        <text>Kundenwunsch aufnehmen</text>
+      </name>
+      <graphics>
+        <position x="230" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T2">
+      <name>
+        <text>Skizzen entgegennehmen</text>
+      </name>
+      <graphics>
+        <position x="550" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T3">
+      <name>
+        <text>Bestellung ins System eintragen</text>
+      </name>
+      <graphics>
+        <position x="870" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T4">
+      <name>
+        <text>Lager informieren</text>
+      </name>
+      <graphics>
+        <position x="1190" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T5">
+      <name>
+        <text>Vorhandene Teile prüfen</text>
+      </name>
+      <graphics>
+        <position x="1510" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T6">
+      <name>
+        <text>Alle benötigten Teile vorhanden</text>
+      </name>
+      <graphics>
+        <position x="1820" y="80"/>
+      </graphics>
+    </transition>
+    <transition id="T7">
+      <name>
+        <text>Fehlende Teile festgestellt</text>
+      </name>
+      <graphics>
+        <position x="1830" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T8">
+      <name>
+        <text>Fehlende Teile nachbestellen</text>
+      </name>
+      <graphics>
+        <position x="2150" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T9">
+      <name>
+        <text>Teile eingetroffen</text>
+      </name>
+      <graphics>
+        <position x="2470" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T10">
+      <name>
+        <text>Teile bereitstellen</text>
+      </name>
+      <graphics>
+        <position x="2780" y="120"/>
+      </graphics>
+    </transition>
+    <transition id="T12">
+      <name>
+        <text>Produkt herstellen</text>
+      </name>
+      <graphics>
+        <position x="3110" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T13">
+      <name>
+        <text>Produkt überprüfen</text>
+      </name>
+      <graphics>
+        <position x="3430" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T14">
+      <name>
+        <text>Keine Mängel festgestellt</text>
+      </name>
+      <graphics>
+        <position x="3760" y="80"/>
+      </graphics>
+    </transition>
+    <transition id="T15">
+      <name>
+        <text>Mängel festgestellt</text>
+      </name>
+      <graphics>
+        <position x="3760" y="180"/>
+      </graphics>
+    </transition>
+    <transition id="T16">
+      <name>
+        <text>Mängel ausbessern</text>
+      </name>
+      <graphics>
+        <position x="4070" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T17">
+      <name>
+        <text>Qualitätskontrolle abgeschlossen</text>
+      </name>
+      <graphics>
+        <position x="4390" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T18">
+      <name>
+        <text>Mängel behoben</text>
+      </name>
+      <graphics>
+        <position x="4390" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T19">
+      <name>
+        <text>Produkt verpacken</text>
+      </name>
+      <graphics>
+        <position x="4710" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T20">
+      <name>
+        <text>Produkt versenden</text>
+      </name>
+      <graphics>
+        <position x="5030" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T21">
+      <name>
+        <text>Kunden über Versand informieren</text>
+      </name>
+      <graphics>
+        <position x="5670" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T22">
+      <name>
+        <text>Rechnung erstellen</text>
+      </name>
+      <graphics>
+        <position x="5350" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T23">
+      <name>
+        <text>Rechnung versenden</text>
+      </name>
+      <graphics>
+        <position x="5670" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T24">
+      <name>
+        <text>Auftrag abschließen</text>
+      </name>
+      <graphics>
+        <position x="5990" y="130"/>
+      </graphics>
+    </transition>
+    <arc id="a_P1_T1" source="P1" target="T1"/>
+    <arc id="a_T1_P2" source="T1" target="P2"/>
+    <arc id="a_P2_T2" source="P2" target="T2"/>
+    <arc id="a_T2_P3" source="T2" target="P3"/>
+    <arc id="a_P3_T3" source="P3" target="T3"/>
+    <arc id="a_T3_P4" source="T3" target="P4"/>
+    <arc id="a_P4_T4" source="P4" target="T4"/>
+    <arc id="a_T4_P5" source="T4" target="P5"/>
+    <arc id="a_P5_T5" source="P5" target="T5"/>
+    <arc id="a_T5_P6" source="T5" target="P6"/>
+    <arc id="a_P6_T6" source="P6" target="T6"/>
+    <arc id="a_P6_T7" source="P6" target="T7"/>
+    <arc id="a_T7_P8" source="T7" target="P8"/>
+    <arc id="a_P8_T8" source="P8" target="T8"/>
+    <arc id="a_T8_P9" source="T8" target="P9"/>
+    <arc id="a_P9_T9" source="P9" target="T9"/>
+    <arc id="a_T10_P11" source="T10" target="P11"/>
+    <arc id="a_P11_T12" source="P11" target="T12"/>
+    <arc id="a_T12_P12" source="T12" target="P12"/>
+    <arc id="a_P12_T13" source="P12" target="T13"/>
+    <arc id="a_T13_P13" source="T13" target="P13"/>
+    <arc id="a_P13_T14" source="P13" target="T14"/>
+    <arc id="a_T14_P14" source="T14" target="P14"/>
+    <arc id="a_P13_T15" source="P13" target="T15"/>
+    <arc id="a_T15_P15" source="T15" target="P15"/>
+    <arc id="a_P15_T16" source="P15" target="T16"/>
+    <arc id="a_T16_P16" source="T16" target="P16"/>
+    <arc id="a_P14_T17" source="P14" target="T17"/>
+    <arc id="a_T17_P17" source="T17" target="P17"/>
+    <arc id="a_P16_T18" source="P16" target="T18"/>
+    <arc id="a_T18_P17" source="T18" target="P17"/>
+    <arc id="a_P17_T19" source="P17" target="T19"/>
+    <arc id="a_T19_P18" source="T19" target="P18"/>
+    <arc id="a_P18_T20" source="P18" target="T20"/>
+    <arc id="a_T20_P19" source="T20" target="P19"/>
+    <arc id="a_T20_P20" source="T20" target="P20"/>
+    <arc id="a_P19_T21" source="P19" target="T21"/>
+    <arc id="a_T21_P21" source="T21" target="P21"/>
+    <arc id="a_P20_T22" source="P20" target="T22"/>
+    <arc id="a_T22_P22" source="T22" target="P22"/>
+    <arc id="a_P22_T23" source="P22" target="T23"/>
+    <arc id="a_T23_P23" source="T23" target="P23"/>
+    <arc id="a_P23_T24" source="P23" target="T24"/>
+    <arc id="a_P21_T24" source="P21" target="T24"/>
+    <arc id="a_T24_P24" source="T24" target="P24"/>
+    <arc id="nX50hMyAwlyZMOrrd3Ho_" source="T6" target="s1ZP48-6IirovEgoRP08X"/>
+    <arc id="kIlqXQv3BA6VbPKmJBrrP" source="T9" target="s1ZP48-6IirovEgoRP08X"/>
+    <arc id="x8feaMI8uXQZG51fmOSVr" source="s1ZP48-6IirovEgoRP08X" target="T10"/>
+  </net>
+</pnml><?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>net1</text>
+    </name>
+    <place id="P1">
+      <name>
+        <text>Kundenanfrage</text>
+      </name>
+      <initialMarking>
+        <text>1</text>
+      </initialMarking>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="70" y="130"/>
+      </graphics>
+    </place>
+    <place id="P2">
+      <name>
+        <text>Wunsch erfasst</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="390" y="130"/>
+      </graphics>
+    </place>
+    <place id="P3">
+      <name>
+        <text>Skizzen vorhanden</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="710" y="130"/>
+      </graphics>
+    </place>
+    <place id="P4">
+      <name>
+        <text>Bestellung erfasst</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1030" y="130"/>
+      </graphics>
+    </place>
+    <place id="P5">
+      <name>
+        <text>Lager informiert</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1350" y="130"/>
+      </graphics>
+    </place>
+    <place id="P6">
+      <name>
+        <text>Teile geprüft</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1670" y="130"/>
+      </graphics>
+    </place>
+    <place id="P8">
+      <name>
+        <text>Teile fehlen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="1990" y="190"/>
+      </graphics>
+    </place>
+    <place id="P9">
+      <name>
+        <text>Teile bestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="2310" y="190"/>
+      </graphics>
+    </place>
+    <place id="P11">
+      <name>
+        <text>Teile bereitgestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="2950" y="130"/>
+      </graphics>
+    </place>
+    <place id="P12">
+      <name>
+        <text>Produkt hergestellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3270" y="130"/>
+      </graphics>
+    </place>
+    <place id="P13">
+      <name>
+        <text>Produkt geprüft</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3590" y="130"/>
+      </graphics>
+    </place>
+    <place id="P14">
+      <name>
+        <text>Mängelfrei</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4230" y="70"/>
+      </graphics>
+    </place>
+    <place id="P15">
+      <name>
+        <text>Mängel vorhanden</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="3910" y="190"/>
+      </graphics>
+    </place>
+    <place id="P16">
+      <name>
+        <text>Mängel behoben</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4230" y="190"/>
+      </graphics>
+    </place>
+    <place id="P17">
+      <name>
+        <text>Produkt freigegeben</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4550" y="130"/>
+      </graphics>
+    </place>
+    <place id="P18">
+      <name>
+        <text>Produkt verpackt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="4870" y="130"/>
+      </graphics>
+    </place>
+    <place id="P19">
+      <name>
+        <text>Kunde informieren</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5510" y="190"/>
+      </graphics>
+    </place>
+    <place id="P20">
+      <name>
+        <text>Rechnung erstellen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5190" y="70"/>
+      </graphics>
+    </place>
+    <place id="P21">
+      <name>
+        <text>Kunde informiert</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5830" y="190"/>
+      </graphics>
+    </place>
+    <place id="P22">
+      <name>
+        <text>Rechnung erstellt</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5510" y="70"/>
+      </graphics>
+    </place>
+    <place id="P23">
+      <name>
+        <text>Rechnung versendet</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="5830" y="70"/>
+      </graphics>
+    </place>
+    <place id="P24">
+      <name>
+        <text>Auftrag abgeschlossen</text>
+      </name>
+      <capacity>
+        <text>1</text>
+      </capacity>
+      <graphics>
+        <position x="6150" y="130"/>
+      </graphics>
+    </place>
+    <place id="s1ZP48-6IirovEgoRP08X">
+      <name>
+        <text>Teile im Lager</text>
+      </name>
+      <graphics>
+        <position x="2600" y="120"/>
+      </graphics>
+    </place>
+    <transition id="T1">
+      <name>
+        <text>Kundenwunsch aufnehmen</text>
+      </name>
+      <graphics>
+        <position x="230" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T2">
+      <name>
+        <text>Skizzen entgegennehmen</text>
+      </name>
+      <graphics>
+        <position x="550" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T3">
+      <name>
+        <text>Bestellung ins System eintragen</text>
+      </name>
+      <graphics>
+        <position x="870" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T4">
+      <name>
+        <text>Lager informieren</text>
+      </name>
+      <graphics>
+        <position x="1190" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T5">
+      <name>
+        <text>Vorhandene Teile prüfen</text>
+      </name>
+      <graphics>
+        <position x="1510" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T6">
+      <name>
+        <text>Alle benötigten Teile vorhanden</text>
+      </name>
+      <graphics>
+        <position x="1820" y="80"/>
+      </graphics>
+    </transition>
+    <transition id="T7">
+      <name>
+        <text>Fehlende Teile festgestellt</text>
+      </name>
+      <graphics>
+        <position x="1830" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T8">
+      <name>
+        <text>Fehlende Teile nachbestellen</text>
+      </name>
+      <graphics>
+        <position x="2150" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T9">
+      <name>
+        <text>Teile eingetroffen</text>
+      </name>
+      <graphics>
+        <position x="2470" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T10">
+      <name>
+        <text>Teile bereitstellen</text>
+      </name>
+      <graphics>
+        <position x="2780" y="120"/>
+      </graphics>
+    </transition>
+    <transition id="T12">
+      <name>
+        <text>Produkt herstellen</text>
+      </name>
+      <graphics>
+        <position x="3110" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T13">
+      <name>
+        <text>Produkt überprüfen</text>
+      </name>
+      <graphics>
+        <position x="3430" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T14">
+      <name>
+        <text>Keine Mängel festgestellt</text>
+      </name>
+      <graphics>
+        <position x="3760" y="80"/>
+      </graphics>
+    </transition>
+    <transition id="T15">
+      <name>
+        <text>Mängel festgestellt</text>
+      </name>
+      <graphics>
+        <position x="3760" y="180"/>
+      </graphics>
+    </transition>
+    <transition id="T16">
+      <name>
+        <text>Mängel ausbessern</text>
+      </name>
+      <graphics>
+        <position x="4070" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T17">
+      <name>
+        <text>Qualitätskontrolle abgeschlossen</text>
+      </name>
+      <graphics>
+        <position x="4390" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T18">
+      <name>
+        <text>Mängel behoben</text>
+      </name>
+      <graphics>
+        <position x="4390" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T19">
+      <name>
+        <text>Produkt verpacken</text>
+      </name>
+      <graphics>
+        <position x="4710" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T20">
+      <name>
+        <text>Produkt versenden</text>
+      </name>
+      <graphics>
+        <position x="5030" y="130"/>
+      </graphics>
+    </transition>
+    <transition id="T21">
+      <name>
+        <text>Kunden über Versand informieren</text>
+      </name>
+      <graphics>
+        <position x="5670" y="190"/>
+      </graphics>
+    </transition>
+    <transition id="T22">
+      <name>
+        <text>Rechnung erstellen</text>
+      </name>
+      <graphics>
+        <position x="5350" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T23">
+      <name>
+        <text>Rechnung versenden</text>
+      </name>
+      <graphics>
+        <position x="5670" y="70"/>
+      </graphics>
+    </transition>
+    <transition id="T24">
+      <name>
+        <text>Auftrag abschließen</text>
+      </name>
+      <graphics>
+        <position x="5990" y="130"/>
+      </graphics>
+    </transition>
+    <arc id="a_P1_T1" source="P1" target="T1"/>
+    <arc id="a_T1_P2" source="T1" target="P2"/>
+    <arc id="a_P2_T2" source="P2" target="T2"/>
+    <arc id="a_T2_P3" source="T2" target="P3"/>
+    <arc id="a_P3_T3" source="P3" target="T3"/>
+    <arc id="a_T3_P4" source="T3" target="P4"/>
+    <arc id="a_P4_T4" source="P4" target="T4"/>
+    <arc id="a_T4_P5" source="T4" target="P5"/>
+    <arc id="a_P5_T5" source="P5" target="T5"/>
+    <arc id="a_T5_P6" source="T5" target="P6"/>
+    <arc id="a_P6_T6" source="P6" target="T6"/>
+    <arc id="a_P6_T7" source="P6" target="T7"/>
+    <arc id="a_T7_P8" source="T7" target="P8"/>
+    <arc id="a_P8_T8" source="P8" target="T8"/>
+    <arc id="a_T8_P9" source="T8" target="P9"/>
+    <arc id="a_P9_T9" source="P9" target="T9"/>
+    <arc id="a_T10_P11" source="T10" target="P11"/>
+    <arc id="a_P11_T12" source="P11" target="T12"/>
+    <arc id="a_T12_P12" source="T12" target="P12"/>
+    <arc id="a_P12_T13" source="P12" target="T13"/>
+    <arc id="a_T13_P13" source="T13" target="P13"/>
+    <arc id="a_P13_T14" source="P13" target="T14"/>
+    <arc id="a_T14_P14" source="T14" target="P14"/>
+    <arc id="a_P13_T15" source="P13" target="T15"/>
+    <arc id="a_T15_P15" source="T15" target="P15"/>
+    <arc id="a_P15_T16" source="P15" target="T16"/>
+    <arc id="a_T16_P16" source="T16" target="P16"/>
+    <arc id="a_P14_T17" source="P14" target="T17"/>
+    <arc id="a_T17_P17" source="T17" target="P17"/>
+    <arc id="a_P16_T18" source="P16" target="T18"/>
+    <arc id="a_T18_P17" source="T18" target="P17"/>
+    <arc id="a_P17_T19" source="P17" target="T19"/>
+    <arc id="a_T19_P18" source="T19" target="P18"/>
+    <arc id="a_P18_T20" source="P18" target="T20"/>
+    <arc id="a_T20_P19" source="T20" target="P19"/>
+    <arc id="a_T20_P20" source="T20" target="P20"/>
+    <arc id="a_P19_T21" source="P19" target="T21"/>
+    <arc id="a_T21_P21" source="T21" target="P21"/>
+    <arc id="a_P20_T22" source="P20" target="T22"/>
+    <arc id="a_T22_P22" source="T22" target="P22"/>
+    <arc id="a_P22_T23" source="P22" target="T23"/>
+    <arc id="a_T23_P23" source="T23" target="P23"/>
+    <arc id="a_P23_T24" source="P23" target="T24"/>
+    <arc id="a_P21_T24" source="P21" target="T24"/>
+    <arc id="a_T24_P24" source="T24" target="P24"/>
+    <arc id="nX50hMyAwlyZMOrrd3Ho_" source="T6" target="s1ZP48-6IirovEgoRP08X"/>
+    <arc id="kIlqXQv3BA6VbPKmJBrrP" source="T9" target="s1ZP48-6IirovEgoRP08X"/>
+    <arc id="x8feaMI8uXQZG51fmOSVr" source="s1ZP48-6IirovEgoRP08X" target="T10"/>
+  </net>
+</pnml>
