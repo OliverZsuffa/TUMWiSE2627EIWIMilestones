@@ -42,7 +42,7 @@
         <mxCell id="waitProduct" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;symbol=message;symbolFill=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Versandmitteilung erhalten" vertex="1">
           <mxGeometry height="46" width="46" x="2485" y="104.5" as="geometry" />
         </mxCell>
-        <mxCell id="deliveryReceived" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;symbol=general;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Produkt erhalten" vertex="1">
+        <mxCell id="deliveryReceived" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Produkt erhalten" vertex="1">
           <mxGeometry height="46" width="46" x="2409" y="0.5" as="geometry" />
         </mxCell>
         <mxCell id="customerWaitFlow" edge="1" parent="customerLane" source="customerSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.137;entryY=0.542;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.009;exitY=0.498;exitDx=0;exitDy=0;exitPerimeter=0;" target="waitProduct" value="">
@@ -206,7 +206,7 @@
         <mxCell id="orderParts" parent="lane3" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Fehlende Teile nachbestellen" vertex="1">
           <mxGeometry height="68" width="190" x="968" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="waitParts" parent="lane3" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;symbol=general;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Teile eingetroffen" vertex="1">
+        <mxCell id="waitParts" parent="lane3" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Teile eingetroffen" vertex="1">
           <mxGeometry height="46" width="46" x="1288" y="72" as="geometry" />
         </mxCell>
         <mxCell id="lane4" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Produktion" vertex="1">
