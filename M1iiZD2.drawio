@@ -1,0 +1,197 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="lmCIxDWxItpnuWDTW5el">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xW4bLF9Khx-Oy8SM6Qcn-9" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Auftrag erfolgreich abwickeln" vertex="1">
+          <mxGeometry height="80" width="150" x="245" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-8" edge="1" parent="1" source="xW4bLF9Khx-Oy8SM6Qcn-16" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xW4bLF9Khx-Oy8SM6Qcn-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bestellung entgegennehmen (Kundengespräch)" vertex="1">
+          <mxGeometry height="60" width="120" x="-710" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-1" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-5" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-660" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-14" edge="1" parent="1" source="xW4bLF9Khx-Oy8SM6Qcn-20" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xW4bLF9Khx-Oy8SM6Qcn-20" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Kundenanforderungen erfüllen" vertex="1">
+          <mxGeometry height="80" width="150" x="-650" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-4" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-11" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-259" y="180" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-5" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Anforderungen verstehen" vertex="1">
+          <mxGeometry height="80" width="150" x="-790" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-7" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-6" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Alle relevanten Daten vorhanden (Datum, Skizzen)" vertex="1">
+          <mxGeometry height="60" width="120" x="-840" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-9" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bestelldaten ins System eintragen" vertex="1">
+          <mxGeometry height="60" width="120" x="-430" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-11" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Bestellung im System gespeichert" vertex="1">
+          <mxGeometry height="80" width="150" x="-510" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-12" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-13" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bestellung fehlerfrei im System gespeichert" vertex="1">
+          <mxGeometry height="60" width="120" x="-560" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-16" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-17" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bestand prüfen" vertex="1">
+          <mxGeometry height="60" width="120" x="-150" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-18" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Material verfügbar haben" vertex="1">
+          <mxGeometry height="80" width="150" x="-165" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-19" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-20" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Alle benötigten Bauteile verfügbar" vertex="1">
+          <mxGeometry height="60" width="120" x="-280" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-22" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-21" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Fehlende Bauteile kaufen" vertex="1">
+          <mxGeometry height="60" width="120" x="-20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-65" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-23" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-23" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Material verfügbar haben" vertex="1">
+          <mxGeometry height="80" width="150" x="-165" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-32" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-33" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Qualität kontrollieren" vertex="1">
+          <mxGeometry height="60" width="120" x="260" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-34" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Material verfügbar haben" vertex="1">
+          <mxGeometry height="80" width="150" x="245" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-35" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-36" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Produkt besteht die Qualitätskontrolle oder Mängel wurden behoben" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-37" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-38" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Mängel ausbessern" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-66" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-39" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-39" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Produktqualität sicherstellen" vertex="1">
+          <mxGeometry height="80" width="150" x="245" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-67" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-47" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-47" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Sichere und vollständige Lieferung gewährleisten" vertex="1">
+          <mxGeometry height="80" width="150" x="735" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-57" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-49" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="geeignete Packung wählen und verpacken" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-56" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-52" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Produkt sicher verpackt" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-58" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-55" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-55" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Transportschäden vermeiden" vertex="1">
+          <mxGeometry height="80" width="150" x="585" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-59" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-60" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Produkt an die Versandfirma geben" vertex="1">
+          <mxGeometry height="60" width="120" x="945" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-64" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-61" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-61" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Versand vollständig abschließen" vertex="1">
+          <mxGeometry height="80" width="150" x="865" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-62" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-63" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Sendung an Versandfirma übergeben" vertex="1">
+          <mxGeometry height="60" width="120" x="815" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-90" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-70" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="xW4bLF9Khx-Oy8SM6Qcn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-70" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Kaufmännische Abwicklung gewährleisten" vertex="1">
+          <mxGeometry height="80" width="150" x="1275" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-73" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-74" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rechnung erstellen und versenden" vertex="1">
+          <mxGeometry height="60" width="120" x="1220" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-88" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-75" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-75" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Korrekte Rechnung gewährleisten" vertex="1">
+          <mxGeometry height="80" width="150" x="1140" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-76" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-77" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Kunde erhält korrekte Rechnung" vertex="1">
+          <mxGeometry height="60" width="120" x="1090" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-83" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-84" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Versandmitteilung schicken" vertex="1">
+          <mxGeometry height="60" width="120" x="1500" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-89" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-85" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-85" parent="1" style="shape=offPageConnector;whiteSpace=wrap;html=1;direction=west;" value="Kundeninformation sicherstellen" vertex="1">
+          <mxGeometry height="80" width="150" x="1420" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-86" edge="1" parent="1" source="YR4o0zcivDWSGMfNnfky-87" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="YR4o0zcivDWSGMfNnfky-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR4o0zcivDWSGMfNnfky-87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Kunde über Versand informiert" vertex="1">
+          <mxGeometry height="60" width="120" x="1370" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
