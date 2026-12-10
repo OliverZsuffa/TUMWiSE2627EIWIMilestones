@@ -316,7 +316,7 @@
         
             <transition id="T2">
                 <name>
-                    <text>Bestellung aufnehmen</text>
+                    <text>Bestellung entgegennehmen</text>
                 </name>
             </transition>
         
@@ -334,7 +334,7 @@
         
             <transition id="T5">
                 <name>
-                    <text>Teileverfügbarkeit prüfen</text>
+                    <text>Vorhandene Teile prüfen</text>
                 </name>
             </transition>
         
@@ -358,19 +358,19 @@
         
             <transition id="T9">
                 <name>
-                    <text>Fehlende Teile treffen im Lager ein</text>
+                    <text>Teile eingetroffen</text>
                 </name>
             </transition>
         
             <transition id="T10">
                 <name>
-                    <text>Teileverfügbarkeit für Produktion bestätigt</text>
+                    <text>Teile bereitstellen</text>
                 </name>
             </transition>
         
             <transition id="T11">
                 <name>
-                    <text>Nachbestellte Teile für Produktion bereitgestellt</text>
+                    <text>Nachbestellte Teile bereitstellen</text>
                 </name>
             </transition>
         
@@ -382,7 +382,7 @@
         
             <transition id="T13">
                 <name>
-                    <text>Produkt an Qualitätskontrolle übergeben</text>
+                    <text>Produkt überprüfen</text>
                 </name>
             </transition>
         
@@ -406,13 +406,13 @@
         
             <transition id="T17">
                 <name>
-                    <text>Qualitätskontrolle ohne Mängel abgeschlossen</text>
+                    <text>Qualitätskontrolle abgeschlossen</text>
                 </name>
             </transition>
         
             <transition id="T18">
                 <name>
-                    <text>Ausbesserung abgeschlossen</text>
+                    <text>Mängel behoben</text>
                 </name>
             </transition>
         
@@ -436,7 +436,7 @@
         
             <transition id="T22">
                 <name>
-                    <text>Rechnung per Post versenden</text>
+                    <text>Rechnung versenden</text>
                 </name>
             </transition>
         
