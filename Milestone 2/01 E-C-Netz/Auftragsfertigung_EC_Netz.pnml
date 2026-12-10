@@ -2,24 +2,12 @@
     <pnml>
         <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
     
-            <place id="P0">
-                <name>
-                    <text>P0</text>
-                </name>
-                <initialMarking>
-                    <text>1</text>
-                </initialMarking>
-                <capacity>
-                    <text>1</text>
-                </capacity>
-            </place>
-        
             <place id="P1">
                 <name>
                     <text>P1</text>
                 </name>
                 <initialMarking>
-                    <text>0</text>
+                    <text>1</text>
                 </initialMarking>
                 <capacity>
                     <text>1</text>
@@ -48,9 +36,7 @@
                 <capacity>
                     <text>1</text>
                 </capacity>
-            </place>
-        
-            <place id="P4">
+            </place><place id="P4">
                 <name>
                     <text>P4</text>
                 </name>
@@ -302,25 +288,17 @@
                 </capacity>
             </place>
         
-            <transition id="T0">
+            <transition id="T1">
                 <name>
                     <text>Kundenwunsch aufnehmen</text>
                 </name>
             </transition>
         
-            <transition id="T1">
+            <transition id="T2">
                 <name>
                     <text>Skizzen entgegennehmen</text>
                 </name>
-            </transition>
-        
-            <transition id="T2">
-                <name>
-                    <text>Bestellung entgegennehmen</text>
-                </name>
-            </transition>
-        
-            <transition id="T3">
+            </transition><transition id="T3">
                 <name>
                     <text>Bestellung ins System eintragen</text>
                 </name>
@@ -452,18 +430,6 @@
                 </name>
             </transition>
         
-                <arc id="a_T0_P1" source="T0" target="P1">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-            
-                <arc id="a_P0_T0" source="P0" target="T0">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-            
                 <arc id="a_T1_P2" source="T1" target="P2">
                     <inscription>
                         <text>1</text>
@@ -486,21 +452,11 @@
                     <inscription>
                         <text>1</text>
                     </inscription>
-                </arc>
-            
-                <arc id="a_T3_P4" source="T3" target="P4">
+                </arc><arc id="a_T3_P4" source="T3" target="P4">
                     <inscription>
                         <text>1</text>
                     </inscription>
-                </arc>
-            
-                <arc id="a_P3_T3" source="P3" target="T3">
-                    <inscription>
-                        <text>1</text>
-                    </inscription>
-                </arc>
-            
-                <arc id="a_T4_P5" source="T4" target="P5">
+                </arc><arc id="a_T4_P5" source="T4" target="P5">
                     <inscription>
                         <text>1</text>
                     </inscription>
@@ -763,6 +719,7 @@
                         <text>1</text>
                     </inscription>
                 </arc>
+                <arc id="a_P3_T3" source="P3" target="T3"><inscription><text>1</text></inscription></arc>
             
         </net>
     </pnml>
