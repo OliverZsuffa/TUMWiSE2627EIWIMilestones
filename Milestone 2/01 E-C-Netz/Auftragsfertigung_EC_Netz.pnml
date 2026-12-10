@@ -15,7 +15,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="70" y="130"/>
+        <position x="120" y="80"/>
       </graphics>
     </place>
     <place id="P2">
@@ -26,7 +26,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="390" y="130"/>
+        <position x="113" y="249"/>
       </graphics>
     </place>
     <place id="P3">
@@ -37,7 +37,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="710" y="130"/>
+        <position x="108" y="414"/>
       </graphics>
     </place>
     <place id="P4">
@@ -48,7 +48,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="1030" y="130"/>
+        <position x="110" y="589"/>
       </graphics>
     </place>
     <place id="P5">
@@ -59,7 +59,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="1350" y="130"/>
+        <position x="124" y="773"/>
       </graphics>
     </place>
     <place id="P6">
@@ -70,7 +70,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="1670" y="130"/>
+        <position x="120" y="960"/>
       </graphics>
     </place>
     <place id="P7">
@@ -81,7 +81,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="1990" y="190"/>
+        <position x="324" y="988"/>
       </graphics>
     </place>
     <place id="P8">
@@ -92,7 +92,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="2310" y="190"/>
+        <position x="331" y="1127"/>
       </graphics>
     </place>
     <place id="P9">
@@ -100,7 +100,7 @@
         <text>Teile im Lager</text>
       </name>
       <graphics>
-        <position x="2600" y="120"/>
+        <position x="182" y="1182"/>
       </graphics>
     </place>
     <place id="P10">
@@ -111,7 +111,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="2950" y="130"/>
+        <position x="161" y="1392"/>
       </graphics>
     </place>
     <place id="P11">
@@ -122,7 +122,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="3270" y="130"/>
+        <position x="161" y="1595"/>
       </graphics>
     </place>
     <place id="P12">
@@ -133,18 +133,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="3590" y="130"/>
-      </graphics>
-    </place>
-    <place id="P13">
-      <name>
-        <text>Mängelfrei</text>
-      </name>
-      <capacity>
-        <text>1</text>
-      </capacity>
-      <graphics>
-        <position x="4230" y="70"/>
+        <position x="181" y="1803"/>
       </graphics>
     </place>
     <place id="P14">
@@ -155,29 +144,18 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="3910" y="190"/>
-      </graphics>
-    </place>
-    <place id="P15">
-      <name>
-        <text>Mängel behoben</text>
-      </name>
-      <capacity>
-        <text>1</text>
-      </capacity>
-      <graphics>
-        <position x="4230" y="190"/>
+        <position x="360" y="1900"/>
       </graphics>
     </place>
     <place id="P16">
       <name>
-        <text>Produkt freigegeben</text>
+        <text>Qualitätskontrolle abgeschlossen</text>
       </name>
       <capacity>
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="4550" y="130"/>
+        <position x="191" y="2008"/>
       </graphics>
     </place>
     <place id="P17">
@@ -188,29 +166,29 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="4870" y="130"/>
+        <position x="191" y="2218"/>
       </graphics>
     </place>
     <place id="P18">
       <name>
-        <text>Kunde informieren</text>
+        <text>Kundeninformation</text>
       </name>
       <capacity>
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="5510" y="190"/>
+        <position x="259" y="2392"/>
       </graphics>
     </place>
     <place id="P19">
       <name>
-        <text>Rechnung erstellen</text>
+        <text>Rechnungserstellung</text>
       </name>
       <capacity>
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="5190" y="70"/>
+        <position x="134" y="2391"/>
       </graphics>
     </place>
     <place id="P20">
@@ -221,7 +199,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="5830" y="190"/>
+        <position x="312" y="2560"/>
       </graphics>
     </place>
     <place id="P21">
@@ -232,7 +210,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="5510" y="70"/>
+        <position x="100" y="2554"/>
       </graphics>
     </place>
     <place id="P22">
@@ -243,7 +221,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="5830" y="70"/>
+        <position x="210" y="2659"/>
       </graphics>
     </place>
     <place id="P23">
@@ -254,7 +232,7 @@
         <text>1</text>
       </capacity>
       <graphics>
-        <position x="6150" y="130"/>
+        <position x="400" y="2700"/>
       </graphics>
     </place>
     <transition id="T1">
@@ -262,7 +240,7 @@
         <text>Kundenwunsch aufnehmen</text>
       </name>
       <graphics>
-        <position x="230" y="130"/>
+        <position x="117" y="171"/>
       </graphics>
     </transition>
     <transition id="T2">
@@ -270,7 +248,7 @@
         <text>Skizzen entgegennehmen</text>
       </name>
       <graphics>
-        <position x="550" y="130"/>
+        <position x="110" y="330"/>
       </graphics>
     </transition>
     <transition id="T3">
@@ -278,7 +256,7 @@
         <text>Bestellung ins System eintragen</text>
       </name>
       <graphics>
-        <position x="870" y="130"/>
+        <position x="108" y="501"/>
       </graphics>
     </transition>
     <transition id="T4">
@@ -286,7 +264,7 @@
         <text>Lager informieren</text>
       </name>
       <graphics>
-        <position x="1190" y="130"/>
+        <position x="115" y="680"/>
       </graphics>
     </transition>
     <transition id="T5">
@@ -294,7 +272,7 @@
         <text>Vorhandene Teile prüfen</text>
       </name>
       <graphics>
-        <position x="1510" y="130"/>
+        <position x="140" y="860"/>
       </graphics>
     </transition>
     <transition id="T6">
@@ -302,7 +280,7 @@
         <text>Alle benötigten Teile vorhanden</text>
       </name>
       <graphics>
-        <position x="1820" y="80"/>
+        <position x="162" y="1076"/>
       </graphics>
     </transition>
     <transition id="T7">
@@ -310,7 +288,7 @@
         <text>Fehlende Teile festgestellt</text>
       </name>
       <graphics>
-        <position x="1830" y="190"/>
+        <position x="249" y="962"/>
       </graphics>
     </transition>
     <transition id="T8">
@@ -318,7 +296,7 @@
         <text>Fehlende Teile nachbestellen</text>
       </name>
       <graphics>
-        <position x="2150" y="190"/>
+        <position x="359" y="1055"/>
       </graphics>
     </transition>
     <transition id="T9">
@@ -326,7 +304,7 @@
         <text>Teile eingetroffen</text>
       </name>
       <graphics>
-        <position x="2470" y="190"/>
+        <position x="263" y="1169"/>
       </graphics>
     </transition>
     <transition id="T10">
@@ -334,7 +312,7 @@
         <text>Teile bereitstellen</text>
       </name>
       <graphics>
-        <position x="2780" y="120"/>
+        <position x="167" y="1290"/>
       </graphics>
     </transition>
     <transition id="T11">
@@ -342,7 +320,7 @@
         <text>Produkt herstellen</text>
       </name>
       <graphics>
-        <position x="3110" y="130"/>
+        <position x="159" y="1494"/>
       </graphics>
     </transition>
     <transition id="T12">
@@ -350,7 +328,7 @@
         <text>Produkt überprüfen</text>
       </name>
       <graphics>
-        <position x="3430" y="130"/>
+        <position x="168" y="1697"/>
       </graphics>
     </transition>
     <transition id="T13">
@@ -358,7 +336,7 @@
         <text>Keine Mängel festgestellt</text>
       </name>
       <graphics>
-        <position x="3760" y="80"/>
+        <position x="160" y="1900"/>
       </graphics>
     </transition>
     <transition id="T14">
@@ -366,7 +344,7 @@
         <text>Mängel festgestellt</text>
       </name>
       <graphics>
-        <position x="3760" y="180"/>
+        <position x="260" y="1840"/>
       </graphics>
     </transition>
     <transition id="T15">
@@ -374,23 +352,7 @@
         <text>Mängel ausbessern</text>
       </name>
       <graphics>
-        <position x="4070" y="190"/>
-      </graphics>
-    </transition>
-    <transition id="T16">
-      <name>
-        <text>Qualitätskontrolle abgeschlossen</text>
-      </name>
-      <graphics>
-        <position x="4390" y="70"/>
-      </graphics>
-    </transition>
-    <transition id="T17">
-      <name>
-        <text>Mängel behoben</text>
-      </name>
-      <graphics>
-        <position x="4390" y="190"/>
+        <position x="280" y="1980"/>
       </graphics>
     </transition>
     <transition id="T18">
@@ -398,7 +360,7 @@
         <text>Produkt verpacken</text>
       </name>
       <graphics>
-        <position x="4710" y="130"/>
+        <position x="188" y="2115"/>
       </graphics>
     </transition>
     <transition id="T19">
@@ -406,7 +368,7 @@
         <text>Produkt versenden</text>
       </name>
       <graphics>
-        <position x="5030" y="130"/>
+        <position x="195" y="2323"/>
       </graphics>
     </transition>
     <transition id="T20">
@@ -414,7 +376,7 @@
         <text>Kunden über Versand informieren</text>
       </name>
       <graphics>
-        <position x="5670" y="190"/>
+        <position x="300" y="2473"/>
       </graphics>
     </transition>
     <transition id="T21">
@@ -422,7 +384,7 @@
         <text>Rechnung erstellen</text>
       </name>
       <graphics>
-        <position x="5350" y="70"/>
+        <position x="100" y="2470"/>
       </graphics>
     </transition>
     <transition id="T22">
@@ -430,7 +392,7 @@
         <text>Rechnung versenden</text>
       </name>
       <graphics>
-        <position x="5670" y="70"/>
+        <position x="137" y="2626"/>
       </graphics>
     </transition>
     <transition id="T23">
@@ -438,7 +400,7 @@
         <text>Auftrag abschließen</text>
       </name>
       <graphics>
-        <position x="5990" y="130"/>
+        <position x="291" y="2644"/>
       </graphics>
     </transition>
     <arc id="a_P1_T1" source="P1" target="T1"/>
@@ -463,15 +425,9 @@
     <arc id="a_P11_T12" source="P11" target="T12"/>
     <arc id="a_T12_P12" source="T12" target="P12"/>
     <arc id="a_P12_T13" source="P12" target="T13"/>
-    <arc id="a_T13_P13" source="T13" target="P13"/>
     <arc id="a_P12_T14" source="P12" target="T14"/>
     <arc id="a_T14_P14" source="T14" target="P14"/>
     <arc id="a_P14_T15" source="P14" target="T15"/>
-    <arc id="a_T15_P15" source="T15" target="P15"/>
-    <arc id="a_P13_T16" source="P13" target="T16"/>
-    <arc id="a_T16_P16" source="T16" target="P16"/>
-    <arc id="a_P15_T17" source="P15" target="T17"/>
-    <arc id="a_T17_P16" source="T17" target="P16"/>
     <arc id="a_P16_T18" source="P16" target="T18"/>
     <arc id="a_T18_P17" source="T18" target="P17"/>
     <arc id="a_P17_T19" source="P17" target="T19"/>
@@ -489,5 +445,7 @@
     <arc id="nX50hMyAwlyZMOrrd3Ho_" source="T6" target="P9"/>
     <arc id="kIlqXQv3BA6VbPKmJBrrP" source="T9" target="P9"/>
     <arc id="x8feaMI8uXQZG51fmOSVr" source="P9" target="T10"/>
+    <arc id="lwqRDEliqq-ailPPESSmo" source="T13" target="P16"/>
+    <arc id="v1zQjblKP1Nt2svU6LTyR" source="T15" target="P16"/>
   </net>
 </pnml>
