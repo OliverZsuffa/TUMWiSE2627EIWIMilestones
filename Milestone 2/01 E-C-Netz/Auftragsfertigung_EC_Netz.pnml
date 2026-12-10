@@ -26,6 +26,7 @@
     <place id="P21"><name><text>Rechnung erstellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P22"><name><text>Rechnung an Kunden per Post versandt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P23"><name><text>Auftrag abgeschlossen</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
+    <place id="P24"><name><text>Produkt verpackt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <!-- Events -->
     <transition id="T0"><name><text>Kundenwunsch erfragen und Anforderungen aufnehmen</text></name></transition>
     <transition id="T1"><name><text>Skizzen des gewünschten Produkts erstellen oder entgegennehmen</text></name></transition>
@@ -37,20 +38,21 @@
     <transition id="T7"><name><text>Fehlende Teile festgestellt</text></name></transition>
     <transition id="T8"><name><text>Fehlende Teile nachbestellen</text></name></transition>
     <transition id="T9"><name><text>Fehlende Teile treffen im Lager ein</text></name></transition>
-    <transition id="T10"><name><text>Produktion starten, Teile vorhanden</text></name></transition>
-    <transition id="T11"><name><text>Produktion starten, Nachbestellung eingetroffen</text></name></transition>
+    <transition id="T10"><name><text>Teileverfügbarkeit für Produktion bestätigt</text></name></transition>
+    <transition id="T11"><name><text>Nachbestellte Teile für Produktion bereitgestellt</text></name></transition>
     <transition id="T12"><name><text>Produkt herstellen</text></name></transition>
     <transition id="T13"><name><text>Produkt an Qualitätskontrolle übergeben</text></name></transition>
     <transition id="T14"><name><text>Keine Mängel festgestellt</text></name></transition>
     <transition id="T15"><name><text>Mängel festgestellt</text></name></transition>
     <transition id="T16"><name><text>Mängel ausbessern</text></name></transition>
-    <transition id="T17"><name><text>Produkt verpacken, ohne Mängel</text></name></transition>
-    <transition id="T18"><name><text>Produkt verpacken, nach Ausbesserung</text></name></transition>
-    <transition id="T19"><name><text>Produkt versenden</text></name></transition>
+    <transition id="T17"><name><text>Qualitätskontrolle ohne Mängel abgeschlossen</text></name></transition>
+    <transition id="T18"><name><text>Ausbesserung abgeschlossen</text></name></transition>
+    <transition id="T19"><name><text>Produkt verpacken</text></name></transition>
     <transition id="T20"><name><text>Kunden über Versand informieren</text></name></transition>
     <transition id="T21"><name><text>Rechnung erstellen</text></name></transition>
     <transition id="T22"><name><text>Rechnung per Post versenden</text></name></transition>
     <transition id="T23"><name><text>Auftrag abschließen</text></name></transition>
+    <transition id="T24"><name><text>Produkt versenden</text></name></transition>
     <!-- Flow relations -->
     <arc id="A0" source="P0" target="T0"><inscription><text>1</text></inscription></arc>
     <arc id="A1" source="T0" target="P1"><inscription><text>1</text></inscription></arc>
@@ -91,8 +93,10 @@
     <arc id="A36" source="P16" target="T18"><inscription><text>1</text></inscription></arc>
     <arc id="A37" source="T18" target="P17"><inscription><text>1</text></inscription></arc>
     <arc id="A38" source="P17" target="T19"><inscription><text>1</text></inscription></arc>
-    <arc id="A39" source="T19" target="P18"><inscription><text>1</text></inscription></arc>
-    <arc id="A40" source="T19" target="P19"><inscription><text>1</text></inscription></arc>
+    <arc id="A39" source="T19" target="P24"><inscription><text>1</text></inscription></arc>
+    <arc id="A40" source="P24" target="T24"><inscription><text>1</text></inscription></arc>
+    <arc id="A50" source="T24" target="P18"><inscription><text>1</text></inscription></arc>
+    <arc id="A51" source="T24" target="P19"><inscription><text>1</text></inscription></arc>
     <arc id="A41" source="P18" target="T20"><inscription><text>1</text></inscription></arc>
     <arc id="A42" source="T20" target="P20"><inscription><text>1</text></inscription></arc>
     <arc id="A43" source="P19" target="T21"><inscription><text>1</text></inscription></arc>
