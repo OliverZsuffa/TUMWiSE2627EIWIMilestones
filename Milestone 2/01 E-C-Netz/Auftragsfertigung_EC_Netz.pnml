@@ -3,7 +3,7 @@
         <net id="net1" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
 <place id="P1">
                 <name>
-                    <text>P1</text>
+                    <text>Kundenanfrage</text>
                 </name>
                 <initialMarking>
                     <text>1</text>
@@ -14,7 +14,7 @@
             </place>
 <place id="P2">
                 <name>
-                    <text>P2</text>
+                    <text>Wunsch erfasst</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -25,7 +25,7 @@
             </place>
 <place id="P3">
                 <name>
-                    <text>P3</text>
+                    <text>Skizzen vorhanden</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -36,7 +36,7 @@
             </place>
 <place id="P4">
                 <name>
-                    <text>P4</text>
+                    <text>Bestellung erfasst</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -47,7 +47,7 @@
             </place>
 <place id="P5">
                 <name>
-                    <text>P5</text>
+                    <text>Lager informiert</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -58,7 +58,7 @@
             </place>
 <place id="P6">
                 <name>
-                    <text>P6</text>
+                    <text>Teile geprüft</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -69,7 +69,7 @@
             </place>
 <place id="P7">
                 <name>
-                    <text>P7</text>
+                    <text>Alle Teile da</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -80,7 +80,7 @@
             </place>
 <place id="P8">
                 <name>
-                    <text>P8</text>
+                    <text>Teile fehlen</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -91,7 +91,7 @@
             </place>
 <place id="P9">
                 <name>
-                    <text>P9</text>
+                    <text>Teile bestellt</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -102,7 +102,7 @@
             </place>
 <place id="P10">
                 <name>
-                    <text>P10</text>
+                    <text>Teile eingetroffen</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -113,7 +113,7 @@
             </place>
 <place id="P11">
                 <name>
-                    <text>P11</text>
+                    <text>Teile bereitgestellt</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -124,7 +124,7 @@
             </place>
 <place id="P12">
                 <name>
-                    <text>P12</text>
+                    <text>Produkt hergestellt</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -135,7 +135,7 @@
             </place>
 <place id="P13">
                 <name>
-                    <text>P13</text>
+                    <text>Produkt geprüft</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -146,7 +146,7 @@
             </place>
 <place id="P14">
                 <name>
-                    <text>P14</text>
+                    <text>Mängelfrei</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -157,7 +157,7 @@
             </place>
 <place id="P15">
                 <name>
-                    <text>P15</text>
+                    <text>Mängel vorhanden</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -168,7 +168,7 @@
             </place>
 <place id="P16">
                 <name>
-                    <text>P16</text>
+                    <text>Mängel behoben</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -179,7 +179,7 @@
             </place>
 <place id="P17">
                 <name>
-                    <text>P17</text>
+                    <text>Produkt freigegeben</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -190,7 +190,7 @@
             </place>
 <place id="P18">
                 <name>
-                    <text>P18</text>
+                    <text>Produkt verpackt</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -201,7 +201,7 @@
             </place>
 <place id="P19">
                 <name>
-                    <text>P19</text>
+                    <text>Kunde informieren</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -212,7 +212,7 @@
             </place>
 <place id="P20">
                 <name>
-                    <text>P20</text>
+                    <text>Rechnung erstellen</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -223,7 +223,7 @@
             </place>
 <place id="P21">
                 <name>
-                    <text>P21</text>
+                    <text>Kunde informiert</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -234,7 +234,7 @@
             </place>
 <place id="P22">
                 <name>
-                    <text>P22</text>
+                    <text>Rechnung erstellt</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -245,7 +245,7 @@
             </place>
 <place id="P23">
                 <name>
-                    <text>P23</text>
+                    <text>Rechnung versendet</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
@@ -256,7 +256,7 @@
             </place>
 <place id="P24">
                 <name>
-                    <text>P24</text>
+                    <text>Auftrag abgeschlossen</text>
                 </name>
                 <initialMarking>
                     <text>0</text>
