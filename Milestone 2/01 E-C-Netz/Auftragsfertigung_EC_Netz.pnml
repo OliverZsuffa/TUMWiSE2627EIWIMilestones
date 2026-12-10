@@ -13,13 +13,13 @@
     <place id="P8"><name><text>Fehlende Teile festgestellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P9"><name><text>Fehlende Teile nachbestellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P10"><name><text>Alle fehlenden Teile im Lager eingetroffen</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
-    <place id="P11"><name><text>Produktion gestartet</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
+    <place id="P11"><name><text>Alle benötigten Teile liegen vor, Produktion kann beginnen</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P12"><name><text>Produkt fertiggestellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P13"><name><text>Produkt an Qualitätskontrolle übergeben</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P14"><name><text>Keine Mängel festgestellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P15"><name><text>Mängel festgestellt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P16"><name><text>Mängel ausgebessert</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
-    <place id="P17"><name><text>Produkt verpackt</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
+    <place id="P17"><name><text>Produkt zur Verpackung bereit</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P18"><name><text>Versand erfolgt: Kundeninformation ausstehend</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P19"><name><text>Versand erfolgt: Rechnungserstellung ausstehend</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
     <place id="P20"><name><text>Kunde über Versand informiert</text></name><initialMarking><text>0</text></initialMarking><capacity><text>1</text></capacity></place>
