@@ -110,7 +110,7 @@
             <mxPoint x="370" y="95" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="flow2" edge="1" parent="lane1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="informWarehouse" value="">
+        <mxCell id="flow2" edge="1" source="subprocess" parent="lane1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="informWarehouse" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="780" y="95" as="sourcePoint" />
           </mxGeometry>
