@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="ChatGPT">
   <diagram id="bpmn-auftragsfertigung" name="BPMN Auftragsfertigung">
-    <mxGraphModel dx="683" dy="458" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4400" pageHeight="1900" math="0" shadow="0">
+    <mxGraphModel dx="1697" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4400" pageHeight="1900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -17,13 +17,13 @@
           <mxGeometry height="68" width="245" x="350" y="43.5" as="geometry" />
         </mxCell>
         <mxCell id="cEnd" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=end;symbol=general;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Produkt und Rechnung erhalten" vertex="1">
-          <mxGeometry height="42" width="42" x="2746" y="56.5" as="geometry" />
+          <mxGeometry height="42" width="42" x="2788" y="56.5" as="geometry" />
         </mxCell>
         <mxCell id="customerSplit" parent="customerLane" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=parallel;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="2255" y="50" as="geometry" />
+          <mxGeometry height="54" width="54" x="2297" y="50" as="geometry" />
         </mxCell>
         <mxCell id="customerJoin" parent="customerLane" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=parallel;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="2637" y="50.5" as="geometry" />
+          <mxGeometry height="54" width="54" x="2679" y="50.5" as="geometry" />
         </mxCell>
         <mxCell id="cFlow1" edge="1" parent="customerLane" source="pzUarvjKZnrgPFBFf0Gw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="cRequest" value="">
           <mxGeometry relative="1" as="geometry">
@@ -40,15 +40,15 @@
           <mxGeometry height="46" width="46" x="68" y="54.5" as="geometry" />
         </mxCell>
         <mxCell id="deliveryReceived" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;symbol=message;symbolFill=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Paket erhalten" vertex="1">
-          <mxGeometry height="46" width="46" x="2366" y="7.5" as="geometry" />
+          <mxGeometry height="46" width="46" x="2408" y="7.5" as="geometry" />
         </mxCell>
         <mxCell id="customerDeliveryFlow" edge="1" parent="customerLane" source="customerSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.011;entryY=0.481;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.005;exitY=0.496;exitDx=0;exitDy=0;exitPerimeter=0;" target="deliveryReceived" value="">
           <mxGeometry relative="1" x="-0.0568" as="geometry">
             <Array as="points">
-              <mxPoint x="2336" y="76.8" />
-              <mxPoint x="2336" y="29.6" />
+              <mxPoint x="2378" y="76.8" />
+              <mxPoint x="2378" y="29.6" />
             </Array>
-            <mxPoint x="2346" y="77.5" as="sourcePoint" />
+            <mxPoint x="2388" y="77.5" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="customerEndFlow" edge="1" parent="customerLane" source="customerJoin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="cEnd" value="">
@@ -58,13 +58,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="invoiceReceived" parent="customerLane" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=intermediate;symbol=message;symbolFill=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Rechnung erhalten" vertex="1">
-          <mxGeometry height="46" width="46" x="2572" y="135.5" as="geometry" />
+          <mxGeometry height="46" width="46" x="2614" y="135.5" as="geometry" />
         </mxCell>
         <mxCell id="customerInvoiceFlow" edge="1" parent="customerLane" source="customerSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.112;entryY=0.544;entryDx=0;entryDy=0;entryPerimeter=0;" target="invoiceReceived" value="">
           <mxGeometry relative="1" x="-0.0122" as="geometry">
             <Array as="points">
-              <mxPoint x="2336" y="77" />
-              <mxPoint x="2336" y="160.5" />
+              <mxPoint x="2378" y="77" />
+              <mxPoint x="2378" y="160.5" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -84,28 +84,22 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="package" parent="lane6" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Produkt verpacken" vertex="1">
-          <mxGeometry height="68" width="165" x="2104" y="62" as="geometry" />
+          <mxGeometry height="68" width="165" x="1955" y="66" as="geometry" />
         </mxCell>
         <mxCell id="ship" parent="lane6" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Produkt versenden" vertex="1">
-          <mxGeometry height="68" width="165" x="2304" y="62" as="geometry" />
+          <mxGeometry height="68" width="165" x="2164" y="66" as="geometry" />
         </mxCell>
         <mxCell id="parallelSplit" parent="lane6" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=parallel;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="2490" y="69" as="geometry" />
+          <mxGeometry height="54" width="54" x="2374" y="73" as="geometry" />
         </mxCell>
         <mxCell id="parallelJoin" parent="lane6" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=parallel;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="2736" y="69" as="geometry" />
+          <mxGeometry height="54" width="54" x="2763" y="73" as="geometry" />
         </mxCell>
         <mxCell id="end" parent="lane6" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=end;symbol=general;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Auftrag abgeschlossen" vertex="1">
-          <mxGeometry height="46" width="46" x="2856" y="73" as="geometry" />
+          <mxGeometry height="46" width="46" x="2883" y="77" as="geometry" />
         </mxCell>
         <mxCell id="flow23" edge="1" parent="lane6" source="parallelSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="parallelJoin" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="6iUMoGLDuE50CO6tTRmo-1" edge="1" parent="lane6" source="parallelSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.972;exitY=0.514;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.007;entryY=0.506;entryDx=0;entryDy=0;entryPerimeter=0;" target="package" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="2279" y="106" as="sourcePoint" />
-            <mxPoint x="2404" y="84" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="lane1" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;swimlaneFillColor=none;" value="Bestellungseingang" vertex="1">
           <mxGeometry height="190" width="3100" x="34" as="geometry" />
@@ -160,34 +154,37 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="storeParts" parent="lane2" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Teile einlagern" vertex="1">
-          <mxGeometry height="68" width="190" x="1216" y="61" as="geometry" />
+          <mxGeometry height="68" width="190" x="1258" y="61" as="geometry" />
         </mxCell>
         <mxCell id="partsJoin" parent="lane2" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="1466" y="68" as="geometry" />
+          <mxGeometry height="54" width="54" x="1481" y="68" as="geometry" />
         </mxCell>
         <mxCell id="flow9" edge="1" parent="lane2" source="storeParts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="partsJoin" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pzUarvjKZnrgPFBFf0Gw-2" edge="1" parent="lane2" source="partsX" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.519;entryY=-0.005;entryDx=0;entryDy=0;entryPerimeter=0;" target="partsJoin" value="">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="pzUarvjKZnrgPFBFf0Gw-2" edge="1" parent="lane2" source="partsX" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.493;entryY=-0.011;entryDx=0;entryDy=0;entryPerimeter=0;" target="partsJoin" value="">
+          <mxGeometry relative="1" x="0.0022" as="geometry">
             <Array as="points">
               <mxPoint x="1063" y="30" />
-              <mxPoint x="1494" y="30" />
+              <mxPoint x="1507.6" y="30" />
             </Array>
             <mxPoint x="1216" y="30" as="sourcePoint" />
             <mxPoint x="1464" y="30" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="pzUarvjKZnrgPFBFf0Gw-3" connectable="0" parent="pzUarvjKZnrgPFBFf0Gw-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" value="Teile vorhanden" vertex="1">
-          <mxGeometry relative="1" x="0.413" y="-2" as="geometry">
+          <mxGeometry relative="1" x="0.4192" y="-2" as="geometry">
             <mxPoint x="-119" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="makeAvailable" parent="lane2" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Teile bereitstellen" vertex="1">
-          <mxGeometry height="68" width="165" x="1566" y="61" as="geometry" />
+          <mxGeometry height="68" width="165" x="1576" y="61" as="geometry" />
         </mxCell>
         <mxCell id="flow10" edge="1" parent="lane2" source="partsJoin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="makeAvailable" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="waitParts" parent="lane2" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=catching;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Teile eingetroffen" vertex="1">
+          <mxGeometry height="46" width="46" x="1180" y="72" as="geometry" />
         </mxCell>
         <mxCell id="lane3" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Einkauf" vertex="1">
           <mxGeometry height="190" width="3100" x="34" y="380" as="geometry" />
@@ -195,32 +192,29 @@
         <mxCell id="orderParts" parent="lane3" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Fehlende Teile nachbestellen" vertex="1">
           <mxGeometry height="68" width="190" x="968" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="waitParts" parent="lane2" style="shape=mxgraph.bpmn.event;html=1;perimeter=ellipsePerimeter;aspect=fixed;outline=catching;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="Teile eingetroffen" vertex="1">
-          <mxGeometry height="46" width="46" x="1150" y="72" as="geometry" />
-        </mxCell>
         <mxCell id="lane4" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Produktion" vertex="1">
           <mxGeometry height="190" width="3100" x="34" y="570" as="geometry" />
         </mxCell>
         <mxCell id="manufacture" parent="lane4" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Produkt herstellen" vertex="1">
-          <mxGeometry height="68" width="170" x="1564" y="61" as="geometry" />
+          <mxGeometry height="68" width="170" x="1574" y="61" as="geometry" />
         </mxCell>
         <mxCell id="repair" parent="lane4" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Mängel ausbessern" vertex="1">
-          <mxGeometry height="68" width="170" x="1785" y="61" as="geometry" />
+          <mxGeometry height="68" width="170" x="1795" y="61" as="geometry" />
         </mxCell>
         <mxCell id="lane5" parent="companyPool" style="swimlane;html=1;startSize=32;horizontal=0;collapsible=0;fillColor=#FFFFFF;swimlaneLine=1;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=13;" value="Qualitätskontrolle" vertex="1">
           <mxGeometry height="190" width="3100" x="34" y="760" as="geometry" />
         </mxCell>
         <mxCell id="quality" parent="lane5" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Qualitätskontrolle durchführen" vertex="1">
-          <mxGeometry height="68" width="190" x="1554" y="61" as="geometry" />
+          <mxGeometry height="68" width="190" x="1564" y="61" as="geometry" />
         </mxCell>
         <mxCell id="qualityX" parent="lane5" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="1843" y="68" as="geometry" />
+          <mxGeometry height="54" width="54" x="1853" y="68" as="geometry" />
         </mxCell>
         <mxCell id="flow13" edge="1" parent="lane5" source="quality" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="qualityX" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qualityJoin" parent="lane5" style="shape=mxgraph.bpmn.gateway2;html=1;perimeter=rhombusPerimeter;outline=none;symbol=none;gwType=exclusive;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;" value="" vertex="1">
-          <mxGeometry height="54" width="54" x="2006" y="68" as="geometry" />
+          <mxGeometry height="54" width="54" x="2016" y="68" as="geometry" />
         </mxCell>
         <mxCell id="flow14" edge="1" parent="lane5" source="qualityX" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="qualityJoin" value="Keine Mängel">
           <mxGeometry relative="1" as="geometry" />
@@ -229,16 +223,25 @@
           <mxGeometry height="190" width="3100" x="34" y="1150" as="geometry" />
         </mxCell>
         <mxCell id="createInvoice" parent="lane8" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Rechnung erstellen" vertex="1">
-          <mxGeometry height="68" width="175" x="2286" y="61" as="geometry" />
+          <mxGeometry height="68" width="175" x="2313" y="61" as="geometry" />
         </mxCell>
         <mxCell id="sendInvoice" parent="lane8" style="shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=user;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="Rechnung versenden" vertex="1">
-          <mxGeometry height="68" width="175" x="2506" y="61" as="geometry" />
+          <mxGeometry height="68" width="175" x="2533" y="61" as="geometry" />
         </mxCell>
         <mxCell id="flow22" edge="1" parent="lane8" source="createInvoice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="sendInvoice" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="flow17" edge="1" parent="companyPool" source="qualityJoin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.531;entryY=0.037;entryDx=0;entryDy=0;entryPerimeter=0;" target="package" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="shipToParallelSplit" edge="1" parent="companyPool" source="ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="parallelSplit" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow7" edge="1" parent="companyPool" source="orderParts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.505;entryY=1.007;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.001;exitY=0.529;exitDx=0;exitDy=0;exitPerimeter=0;" target="waitParts" value="">
+          <mxGeometry relative="1" x="-0.3093" as="geometry">
+            <mxPoint x="1234.57" y="476.15599999999995" as="sourcePoint" />
+            <mxPoint x="1500" y="475" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="flow3" edge="1" parent="1" source="informWarehouse" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="checkParts" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -277,12 +280,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="flow7" edge="1" parent="1" source="orderParts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=-0.001;entryY=0.514;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.003;exitY=0.517;exitDx=0;exitDy=0;exitPerimeter=0;" target="waitParts" value="">
-          <mxGeometry relative="1" x="-0.4699" as="geometry">
-            <mxPoint x="1480" y="745" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="flow21" edge="1" parent="1" source="parallelSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.512;exitY=1.011;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.535;entryDx=0;entryDy=0;entryPerimeter=0;" target="createInvoice" value="">
+        <mxCell id="flow21" edge="1" parent="1" source="parallelSplit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.512;exitY=1.011;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.511;entryY=-0.019;entryDx=0;entryDy=0;entryPerimeter=0;" target="createInvoice" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="flow24" edge="1" parent="1" source="sendInvoice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="parallelJoin" value="">
@@ -301,7 +299,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-      <mxCell id="shipToParallelSplit" edge="1" parent="companyPool" source="ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeColor=#000000;fontColor=#000000;fontSize=11;labelBackgroundColor=#FFFFFF;" target="parallelSplit" value=""><mxGeometry relative="1" as="geometry" /></mxCell></root>
+      </root>
     </mxGraphModel>
   </diagram>
 </mxfile>
